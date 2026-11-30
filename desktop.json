@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.24.0",
+  "latest": "0.24.1",
   "versions": [
+    {
+      "version": "0.24.1",
+      "date": "2026-11-30",
+      "notes": "Projects now always show UniForge's own art: every project gets a drawn poster, and its badge shows the project's initials. Pictures from your projects (frames of the running game, the game's app icon) are no longer used, and covers saved that way are removed. A picture you choose with Change Cover… still shows. The posters are richer too: mist between the hills, pine trees, birds, clouds lit by the sun, shooting stars at night, a boat at sea and a moon beside planets.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.24.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-mac-arm64.zip",
+          "sha256": "56fac95a04a44185b76312953ef488877e22ca44b4cb661ea76a5d4c42aca773",
+          "size": 188189691,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-mac-x64.zip",
+          "sha256": "dbbac18808bf88b6864de5ce6f48aa2dbf635c5334ca461a4c2a1c5760b7299d",
+          "size": 188902693,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-win-x64.exe",
+          "sha256": "bd323f0c33ecb60d841673365829618f246d9376e7872963678163df6966385e",
+          "size": 174948193,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.1/UniForge-win-x64-package.zip",
+            "sha256": "718b593a40b8ec3a18b0e41a73a2229a407f65419b91689a0b2c52ac754c0721",
+            "size": 219630041
+          }
+        }
+      }
+    },
     {
       "version": "0.24.0",
       "date": "2026-11-30",
