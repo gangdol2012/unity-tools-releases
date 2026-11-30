@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.23.2",
+  "latest": "0.24.0",
   "versions": [
+    {
+      "version": "0.24.0",
+      "date": "2026-11-30",
+      "notes": "Unity Tools Desktop is now UniForge, with a new look. Home starts with the project you worked on last and shows your projects as a game library with covers. Your paired phone (the UniForge phone app) can start, restart and quit the app, make a new game, open a project in Unity and add files to a project, and phones get Play as hardware video: far less data and 60 FPS on ordinary Wi-Fi. Phones can also start chats and Edit tasks on a model set and rename or archive chats. Builds put Unity Edit Tools images in at the size the screen needs (Fit Images to the Screen, on by default). Updates are now unpacked completely before anything is replaced, so turning the computer off during an update can no longer delete the app. On a Mac the app is renamed UniForge.app the next time you quit it; settings, keys and phone pairing stay as they are.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.24.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-mac-arm64.zip",
+          "sha256": "86eb503b47578d699afafbea5e08667d98cc00e517a4477e960c63d316991140",
+          "size": 188197411,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-mac-x64.zip",
+          "sha256": "5687833d06275a15e02882ab31304666d6798bead0ac9edceae0d773b58b08c7",
+          "size": 188910392,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-win-x64.exe",
+          "sha256": "8e42f33059eb8f756954226c58e9eff969216975cebdd9082cb8ae266d510e8d",
+          "size": 174955474,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.0/UniForge-win-x64-package.zip",
+            "sha256": "cf6a718789d2d1463f8ee1e934bbab456de94822ed818e98ebce6f219aed23c9",
+            "size": 219637536
+          }
+        }
+      }
+    },
     {
       "version": "0.23.2",
       "date": "2026-11-24",
