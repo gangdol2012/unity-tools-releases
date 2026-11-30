@@ -80,6 +80,16 @@
       "name": "unity-tools-base",
       "versions": [
         {
+          "version": "0.4.5",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.5/unity-tools-base-0.4.5.vsix",
+          "sha256": "4598e09a6a01d4e760d82b549d17d4f7b5092a03fbbd3d392daf6971f36128b2",
+          "size": 174654,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- **New route `POST /v1/base/editor/quit`** (`UnityToolsEditorQuit.cs`, registered before the bridge listens). Body\n  `{\"unsaved\": \"ask\" | \"save\" | \"discard\"}`. A running game is stopped first (`stoppingPlay`: ask again). With `ask`,\n  scenes and an open prefab with unsaved changes are listed (`unsaved`) and nothing changes. With `save`, each is saved\n  where it lives (a never-saved scene goes to a free `Assets/Untitled.unity` name); with `discard` they are dropped.\n  Changed assets are then saved as Unity's own Quit does, and Unity exits 0.3 s after answering `quitting`. UniForge\n  uses it to close Unity from a phone, where nobody can answer Unity's \"save the changes?\" question. Nothing calls it\n  in VS Code. Package version 0.1.8 (`COMPONENT_VERSION`, `UnityToolsCapability` and the tests that pin it follow)."
+        },
+        {
           "version": "0.4.4",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.4/unity-tools-base-0.4.4.vsix",
@@ -1133,5 +1143,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-11-30T04:39:15.254Z"
+  "updatedAt": "2026-11-30T12:11:21.983Z"
 }
