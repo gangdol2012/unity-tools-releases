@@ -80,6 +80,16 @@
       "name": "unity-tools-base",
       "versions": [
         {
+          "version": "0.4.4",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.4/unity-tools-base-0.4.4.vsix",
+          "sha256": "2036c0f09e99bd62040592680fb3bf64379274f230405c8d487c84e6078c1c46",
+          "size": 169861,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- **Unity can answer some of its own questions.** New `UnityToolsQuestions.cs`: when `UserSettings/UnityToolsQuestions.json`\n  exists (Unity Tools Desktop writes it from Settings › Unity’s Questions), a main-thread timer that also runs inside\n  Unity’s modal loop (macOS: CFRunLoop timer in the common modes; Windows: a thread timer) finds Unity’s question,\n  matches it against the file’s rules (title or message text) and presses the chosen button from inside Unity, so\n  it works with Unity hidden, minimized or on another desktop. Each answer is logged to the Console and appended to\n  `Library/com.gangdol.unity-tools/answered-questions.jsonl`. Without that file nothing runs, so VS Code-only projects\n  are unchanged. Package version 0.1.7 (`COMPONENT_VERSION`, `UnityToolsCapability` and the tests that pin it follow)."
+        },
+        {
           "version": "0.4.3",
           "date": "2026-11-02",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.3/unity-tools-base-0.4.3.vsix",
@@ -135,6 +145,18 @@
       "id": "gangdol.unity-play-tools",
       "name": "unity-play-tools",
       "versions": [
+        {
+          "version": "0.5.0",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-play-tools-v0.5.0/unity-play-tools-0.5.0.vsix",
+          "sha256": "d92d46105c242e09490a6d7b39ff08cea4047e23e052e9af7b33256147bd69ea",
+          "size": 348181,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Unity package **0.1.12**. The desktop panel (BC7), its JPEG fallback, Debug's isolated streams, agent captures and\nrecording behave as before. Details, measurements and the per-stage budget: `docs/video-stream-0.5.0.md`.\n\n- **Raw video frames from Unity.** The frame route takes `formats=nv12`: Unity converts the view to NV12 (BT.709,\n  limited range) on the GPU (`PackNv12` in `UnityPlayRecord.compute`) from the same oriented copy the BC7 stream\n  makes, and reads it back asynchronously into a pooled body (`UNV1` header, `UnityDeviceStreamNv12Frame`). NV12\n  clients have their own latest-frame slot and their own capture rate, and never count in the BC7/JPEG choice, so a\n  phone streaming video leaves the panel on BC7 at its own rate. While Unity can't make NV12 (no compute shaders or\n  asynchronous readback, a GPU failure: off for 2 s, doubling up to a minute) those clients get JPEG frames with the\n  reason. Status adds `videoAvailable`, `videoUnavailableReason`, `videoClients` and `videoCaptureFps`.\n- **Hardware encoding for Connection** (`connection.createClient().openVideo()`): pulls NV12 frames on its own client\n  (`videoStream.js`) only as fast as Connection's window allows, and encodes each one (`videoEncoder.js`):\n  - macOS: `assets/native/darwin/uct-vtenc`, a small universal VideoToolbox program (source `native/uct-vtenc`):\n    hardware H.264/HEVC, every frame out as soon as it is encoded (ffmpeg's VideoToolbox wrapper holds each frame\n    until the next arrives), a ke"
+        },
         {
           "version": "0.4.6",
           "date": "2026-11-01",
@@ -211,6 +233,18 @@
       "id": "gangdol.unity-edit-tools",
       "name": "unity-edit-tools",
       "versions": [
+        {
+          "version": "0.7.4",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-edit-tools-v0.7.4/unity-edit-tools-0.7.4.vsix",
+          "sha256": "f95ea5720e7e8159ce04566d84cb42af41398e0ef1ac50732f7fc8207eccf48e",
+          "size": 976457,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "- **Scale markers.** Edit keeps making its images at full upscale quality, so an image is often far larger than it\n  shows (a 46×31 dot stored at 1539×1022). After each Apply batch, every Edit image the destination shows is marked\n  in its import settings with the largest size it shows at and the canvas it shows on (UI: the design canvas; world\n  sprites: the game's reference screen). Unity Build Tools 0.3.1 reads the marks before a build and puts each image in\n  at the size the target screen needs, compressed; the PNG and the editor's own settings don't change.\n- Nothing else changes: Apply, upscale levels and what Edit shows in Unity stay as they were."
+        },
         {
           "version": "0.7.3",
           "date": "2026-11-06",
@@ -767,6 +801,16 @@
       "name": "unity-connection-tools",
       "versions": [
         {
+          "version": "0.8.0",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.8.0/unity-connection-tools-0.8.0.vsix",
+          "sha256": "6437ee7ec4ee87757e054782a607fea4852ed7b380cc9792931ab852e9d79027",
+          "size": 189755,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "Needs Unity Play Tools 0.5.0 (Unity package 0.1.12) and Unity Connect for Android 0.10.0 for video; every older part\nkeeps working with JPEG pictures as before. Measurements: Play's `docs/video-stream-0.5.0.md`.\n\n- **`play.stream.start { formats }`**: the formats the viewer can show, best first (`[\"h264\", \"hevc\", \"jpeg\"]`).\n  The PC streams the first video codec it can encode (`format` in the result), else JPEG with\n  `videoUnavailableReason`. Viewers that send no `formats` get JPEG, as before.\n- **Video frames**: `play.frame` with `format: \"h264\" | \"hevc\"`, `keyframe`, `codedWidth`/`codedHeight` (the even\n  size the encoder used; crop to `width`/`height`) and one Annex B access unit (parameter sets on key frames). Every\n  frame must reach the decoder in order; a gap in `sequence` means one was lost.\n- **`play.keyframe { streamId, after }`**: the viewer asks for a key frame (its decoder restarted, or it saw a gap\n  after sequence `after`). Lost frames reported by `play.ack { dropped: true }` do the same. One key frame answers a\n  whole burst of losses.\n- **`play.stream.format`** event: the encoder in use (`encoder`, `hardware`), or a switch to JPEG with the reason\n  (`temporary: true` while Unity itself can't make video frames, or with `code: \"VIDEO_SIZE\"` while the encoder can't\n  take the view's size).\n- A key frame that can't be sent (a congested connection) is asked for again with the next frame (found in review:\n  before, the phone could wait for it for good).\n- **A dela"
+        },
+        {
           "version": "0.5.0",
           "date": "2026-11-02",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.5.0/unity-connection-tools-0.5.0.vsix",
@@ -826,6 +870,18 @@
       "id": "gangdol.unity-build-tools",
       "name": "unity-build-tools",
       "versions": [
+        {
+          "version": "0.3.1",
+          "date": "2026-11-30",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.3.1/unity-build-tools-0.3.1.vsix",
+          "sha256": "ef389d762cf88ba05225d024e9c9a71b0d7f03c842bb14147abb4170baf7607b",
+          "size": 284642,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Goes with Unity Edit Tools 0.7.4. Unity package 0.3.1.\n\n- **Images fit the screen before packing.** Unity Edit Tools 0.7.4 marks each of its images with the largest size it\n  shows at. Before a build, Build gives every marked image the build platform's own setting: the size the target\n  screen needs (Android and web 1080 px, iOS 1320 px, desktops 4K, short side), never larger than the image, and\n  compressed. The PNG and the editor's own settings stay as they are. A platform setting made by hand is never\n  changed. On by default; **Fit Images to the Screen** in the menu next to Build turns it off (the images then go\n  in at full size again). Found on a webtoon project whose Android build failed: 17.5 GB of uncompressed upscaled\n  images (a 46×31 dot stored at 1539×1022) became ~480 MB.\n- **A build too big for Android says why.** \"Archive's size exceeds the limit of 4GByte\" from Gradle now shows\n  \"The game is too big for one Android package\" with what to do, instead of the general Gradle hint."
+        },
         {
           "version": "0.3.0",
           "date": "2026-11-12",
@@ -1077,5 +1133,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-11-12T15:07:15.659Z"
+  "updatedAt": "2026-11-30T04:39:15.254Z"
 }
