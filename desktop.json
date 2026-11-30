@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.24.1",
+  "latest": "0.24.2",
   "versions": [
+    {
+      "version": "0.24.2",
+      "date": "2026-11-30",
+      "notes": "You can now close Unity for a project from your phone. In the UniForge phone app, tap \"Unity is open\" at the top of a project and choose Close Unity. If Unity has scenes with unsaved changes, the phone lists them and asks whether to save them first. A running game is stopped before Unity closes. If Unity doesn't close (it is busy, or showing a question on the computer), the phone offers Force close. Comes with Unity Tools Base 0.1.8 for your projects. Needs UniForge for Android 0.12.0.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.24.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-mac-arm64.zip",
+          "sha256": "24068f1e99b6013191ba6cc2831d1f2f60707b826e3d8d9aa2fe0632831deb9a",
+          "size": 188196883,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-mac-x64.zip",
+          "sha256": "7b10924c1cfc5b3a1374f2050c62bff18e73838ba6943778c1654c8310a1cb00",
+          "size": 188909858,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-win-x64.exe",
+          "sha256": "19aef503d1a3760907269072fda9895a13637de561161cd53d0f644702df51da",
+          "size": 174954507,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.24.2/UniForge-win-x64-package.zip",
+            "sha256": "b7b299bdf16fcd4832dc7df9b16b0ee77dec440b570004efd005ae61f400a28f",
+            "size": 219637013
+          }
+        }
+      }
+    },
     {
       "version": "0.24.1",
       "date": "2026-11-30",
