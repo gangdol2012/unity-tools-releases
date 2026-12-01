@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.24.2",
+  "latest": "0.25.0",
   "versions": [
+    {
+      "version": "0.25.0",
+      "date": "2026-12-01",
+      "notes": "Your phone can now open this computer's files: in UniForge for Android (0.13.0 or newer), tap Files to browse your folders and drives, open photos, videos and documents, save them to the phone, send files from the phone to the computer, and make folders, rename, move or delete (deleting goes to the Trash or Recycle Bin). Agent now notices when Unity shows a question (for example \"Reload\" or \"Continue\"), reads it and answers it for you. Build is no longer experimental and is on in every project (you can still turn it off in a project). Setup has a new Permissions section that asks once for everything UniForge may need: files and folders, Accessibility and notifications on a Mac, phone connections through the firewall on Windows. From this version the Mac app is signed with a Developer ID, so macOS keeps your answers after updates; it asks one last time after this update. Comes with Unity Tools Base 0.1.9 for your projects.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.25.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-mac-arm64.zip",
+          "sha256": "c571cda151cd551e76f338cfcb68b6412cd47544969d8943c2809adb850cf47c",
+          "size": 188302258,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-mac-x64.zip",
+          "sha256": "bcc542459888015f7e1687b91c545846bcf7001046a6736ee84b7eea04d29353",
+          "size": 189114091,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-win-x64.exe",
+          "sha256": "a37c0e73630f265f06e6e3ee5e1143ccb3caa2ebc8b3408fe6b0547bbfd68d0c",
+          "size": 174993804,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.25.0/UniForge-win-x64-package.zip",
+            "sha256": "13199bea28cd694f192ba746fb549de4f137fd7d52b0575d6781274735b6e4bf",
+            "size": 219678187
+          }
+        }
+      }
+    },
     {
       "version": "0.24.2",
       "date": "2026-11-30",
