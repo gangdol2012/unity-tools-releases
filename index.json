@@ -156,6 +156,18 @@
       "name": "unity-play-tools",
       "versions": [
         {
+          "version": "0.6.0",
+          "date": "2026-12-02",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-play-tools-v0.6.0/unity-play-tools-0.6.0.vsix",
+          "sha256": "901c4bff3066aeedfc4389cd072f854c22d6043dc140d6f28390a6a269807e95",
+          "size": 388978,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Unity package **0.1.13**. The desktop panel, Debug's isolated streams, agent captures and recording behave as before.\n\n- **The phone's keyboard is the game's on-screen keyboard, as in the game built for that phone.** While a Unity\n  Connect phone controls Play (it long-polls the new `GET …/keyboard` route with `attach=1`), a project that builds for\n  Android or iOS on Unity 6+ sees a real touch keyboard: `TouchScreenKeyboard.isSupported` is true, `Open` shows the\n  phone's keyboard, `text`/`selection` follow what is typed there, Done, Back and Cancel set `status`, and `area`/\n  `visible` say where the keyboard covers the game. TextMeshPro and uGUI input fields therefore run their own phone code\n  (no caret with a visible input box, character-by-character validation, the character limit, Done submits, Back\n  cancels), and game code that moves its UI above the keyboard works. iOS's Cancel gives back the opening text, as iOS\n  does. When the phone lets go (or Play Mode ends), an open keyboard closes as LostFocus.\n  - **How:** an IL post-processor (`CodeGen/`, assembly `Unity.UnityTools.Play.CodeGen`, needs `com.unity.nuget.mono-cecil`)\n    points the game's TouchScreenKeyboard calls at `UnityTools.Play.PlayKeyboardRedirect` in **Editor compilations\n    only** (never a player build); inside TMP_InputField and uGUI's InputField it also points `Application.platform`\n    and `BaseInput.touchSupported` there, so those fields take their phone code paths only while a phone types. Every"
+        },
+        {
           "version": "0.5.0",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-play-tools-v0.5.0/unity-play-tools-0.5.0.vsix",
@@ -811,6 +823,16 @@
       "name": "unity-connection-tools",
       "versions": [
         {
+          "version": "0.10.0",
+          "date": "2026-12-02",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.10.0/unity-connection-tools-0.10.0.vsix",
+          "sha256": "2e35922fa4a9f0224c3b050874f75487b6a1e091417f8832f98d41584454d082",
+          "size": 193726,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "Needs Unity Play Tools 0.6.0 (Unity package 0.1.13) and UniForge for Android 0.15.0; older parts keep working without it.\n\n- **`play.stream.start { keyboard: true }`** (only with input): the PC follows the game's keyboard for this viewer and\n  sends **`play.keyboard`** events whenever it changes: `open`, `id`, `text`, `selectionStart`/`selectionEnd`, `basedOn`\n  (the newest phone edit Unity had applied), `keyboardType`, `autocorrection`, `multiline`, `secure`, `characterLimit`,\n  `inputBar`, `platform` (`android-gameactivity`, `android-activity`, `ios`, `editor`) and `mode` (`redirect` or\n  `direct`). The answer says `keyboard: true`, or `false` with `keyboardUnavailableCode: \"UPDATE_PLAY\"` for an older Play.\n  A Play package Unity hasn't loaded yet gives one `play.keyboard { available: false, code: \"UNITY_IMPORTING\" }`.\n- Each long-poll renews the viewer's claim to type into the game; stopping the stream (or turning input off) gives it\n  up at once. Restarting the stream to change sound or frame rate, or the same phone taking over on a new connection,\n  keeps it, so an open keyboard stays up.\n- **`play.input { type: \"keyboard\" }`**: text, Done, Back, focus lost and where the keyboard covers the game. These don't\n  wait for a fresh frame (they don't point at the picture) but keep their order among touches; the frame's view\n  revision is removed before they reach Unity.\n- `play.methods` describes it under `stream.keyboard`."
+        },
+        {
           "version": "0.8.0",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.8.0/unity-connection-tools-0.8.0.vsix",
@@ -1143,5 +1165,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-11-30T12:11:21.983Z"
+  "updatedAt": "2026-12-02T17:58:29.257Z"
 }
