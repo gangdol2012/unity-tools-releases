@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.26.0",
+  "latest": "0.26.1",
   "versions": [
+    {
+      "version": "0.26.1",
+      "date": "2026-12-02",
+      "notes": "Windows: drive names in Korean now show correctly in Files on the phone. Before, a drive named in Korean (or any non-English name) showed as garbled characters such as \"�ڷ�â��1\" in the phone's drive list and folder path bar; opening and copying files still worked. Macs were not affected. Windows copies on 0.26.0 update to this by themselves.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.26.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-mac-arm64.zip",
+          "sha256": "04950e2a56f437864560e9c29c19903e440b4655f3b9f52b1c4cbf1e3dd8802f",
+          "size": 188316576,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-mac-x64.zip",
+          "sha256": "69f156bcbd8457ea0eb2a0f4cc65448b8c7c2117d106c20c1082ce361ba19856",
+          "size": 189128414,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-win-x64.exe",
+          "sha256": "d58f2a58a360bdb52215c26ad4de396c1d4c622a160ef24a5f10d5bfe5d35043",
+          "size": 175007384,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.1/UniForge-win-x64-package.zip",
+            "sha256": "b0df7a6b84c1f0316c4c508fa8f937a23268651f8d8b4d973be56dd514bee5b9",
+            "size": 219692418
+          }
+        }
+      }
+    },
     {
       "version": "0.26.0",
       "date": "2026-12-02",
