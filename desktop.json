@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.25.0",
+  "latest": "0.26.0",
   "versions": [
+    {
+      "version": "0.26.0",
+      "date": "2026-12-02",
+      "notes": "Install on Phone: in the Build tab, send a finished Android build (APK or App Bundle) to your phone and UniForge for Android (0.14.0 or newer) installs it for you; App Bundles are turned into an installable app on this computer first. Windows: updates install again. On Windows 11, versions 0.24.0 to 0.25.0 downloaded updates but never installed them (\"Restart to Update\" closed the app without reopening it). If you have one of those versions on Windows, install this one once from this page; later updates install by themselves again.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.26.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-mac-arm64.zip",
+          "sha256": "875691e6e420a3ca3d10d28fd50f9c4bc8616dd83042c86ed2dbb75249befff8",
+          "size": 188316367,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-mac-x64.zip",
+          "sha256": "6d6b1e2a687de95c1b4eb4ac746fe2119d32f34c798c2f83ef5ef7a530fa4d1d",
+          "size": 189128241,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-win-x64.exe",
+          "sha256": "02b4dada3425c17741722eb94f7f2240e22c56619984e4f1b30de164bd586b31",
+          "size": 175007412,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.26.0/UniForge-win-x64-package.zip",
+            "sha256": "a51d08ee405325188231e25fc103d9eff38e581cf5c83bc728783b7445c49b5a",
+            "size": 219692264
+          }
+        }
+      }
+    },
     {
       "version": "0.25.0",
       "date": "2026-12-01",
