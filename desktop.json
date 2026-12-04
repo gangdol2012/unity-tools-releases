@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.28.0",
+  "latest": "0.28.1",
   "versions": [
+    {
+      "version": "0.28.1",
+      "date": "2026-12-04",
+      "notes": "Faster Applies in Edit, with the same abilities. Edit now makes up to 20 piece images at a time (was 10) while the model identifies fonts, reads the SDK and plans the Unity hierarchy, and an image service that asks to slow down is waited out instead of failing the piece. New Apply tools for work models used to do by hand: capture with compare (the design and the Unity result side by side, with close-ups of every live text), font samples (the design's lettering next to candidate fonts, found on this computer or downloaded from Google Fonts), and assembly placements (where every piece goes, in the destination's pixels). Fixes: text placed by an Apply keeps its requested size more often (the fit now compares the drawn letters with the box); prefab previews of 2D-lit sprites are captured lit instead of black; a scene capture says when a camera hides a canvas; new groups in a scene get the scene camera's world frame; a backdrop a pixel short of the canvas is covered instead of refused; the SDK's typings now ship with the app. Bundled Unity packages: Edit 0.7.5 (Base, Play, Debug and Build unchanged). Estimated from recorded Applies: about 40% shorter Applies than 0.28.0 (not yet measured in a live Apply).",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.28.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-mac-arm64.zip",
+          "sha256": "bfe0a9393be5f61e85ce9056b31d43e1ed6aa90276b8fae0cc5afcc1b071eddc",
+          "size": 188439675,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-mac-x64.zip",
+          "sha256": "aeb0ba3051cc70d77bdd2e5f0f796386558e533fff92e2022572356fe7f911da",
+          "size": 189251482,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-win-x64.exe",
+          "sha256": "45412cd4ce11e5ca872856b99e6cbb6348e95f352936217d73f5f66782afb542",
+          "size": 175119688,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.1/UniForge-win-x64-package.zip",
+            "sha256": "10b25733c58bb2c2fed32263845dfc9f14b488c52104f1cb89438f3eac937098",
+            "size": 219812067
+          }
+        }
+      }
+    },
     {
       "version": "0.28.0",
       "date": "2026-12-04",
