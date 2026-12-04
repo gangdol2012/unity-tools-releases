@@ -256,6 +256,18 @@
       "name": "unity-edit-tools",
       "versions": [
         {
+          "version": "0.7.5",
+          "date": "2026-12-04",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-edit-tools-v0.7.5/unity-edit-tools-0.7.5.vsix",
+          "sha256": "cca2beece14320aec319a59ec87daaeeb47a808d9f8059eacbee039aa16eb9b1",
+          "size": 997745,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "- **Live text keeps its size.** A text box drawn around the design's letters (the live_text rectangle) no longer shrinks\n  its text: the fit now compares the letters Unity draws with the box, not the font's whole line height (ascender and\n  descender room made nearly every such box shrink its text to ~0.65–0.85 of the size asked for). Text that really runs\n  wider or taller than its box still shrinks, as before.\n- **Prefab previews light 2D sprites.** Under URP's 2D Renderer, a prefab whose sprites use a lit material rendered black\n  in captures when some 2D light was visible but no global one (a prefab with its own glow light, for example). When no\n  enabled global 2D light exists anywhere, a neutral one (white, intensity 1) lights the preview copy for that capture\n  only; it is never saved.\n- **Scene captures say why a canvas is missing.** A Screen Space - Camera canvas drawn with a camera that another camera\n  clears over afterwards (or whose camera is off) is hidden in the game, and in the capture; the capture's note now says\n  which camera hides it.\n- **Scene Applies get a world frame.** A new group in a scene is placed through the scene's own camera view (edit.info.\n  worldFrame), as prefab Applies already were; before, models made up a frame and often a second camera.\n- **A backdrop a pixel short is received.** An opaque full-screen surface that came back a pixel or two off the\n  canvas's shape (848x1840 for 852x1846) was refused for transparent edges; the default fit "
+        },
+        {
           "version": "0.7.4",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-edit-tools-v0.7.4/unity-edit-tools-0.7.4.vsix",
@@ -1165,5 +1177,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-12-02T17:58:29.257Z"
+  "updatedAt": "2026-12-04T13:04:36.442Z"
 }
