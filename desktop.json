@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.29.0",
+  "latest": "0.30.0",
   "versions": [
+    {
+      "version": "0.30.0",
+      "date": "2026-12-04",
+      "notes": "New: Make a Video in Voice. A picture of a character (yourself, someone who agreed, or a game character) and a recording become a video of them saying it, lips in sync, made by HeyGen's talking-avatar models with your OpenRouter key. Take the recording from Speak, a script line or any sound file; choose, drop or paste the picture; optionally say how they move. The price shows on the button, videos keep going after a restart and count toward your monthly video limit. Speak recordings and script takes get \"Make a Video…\", and Agent can make talking videos too. You're asked once to agree to use only yourself, people who agreed, or characters you may use. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.30.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-mac-arm64.zip",
+          "sha256": "364e9c98674e7dd0a2e23d1dd54173cb48631df715174c2f441be67230fad8bb",
+          "size": 188646410,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-mac-x64.zip",
+          "sha256": "3c636c2c7295a0000901909a5a487b88e803e8a7d21df7cbeaaacd85c0dd800a",
+          "size": 189458260,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-win-x64.exe",
+          "sha256": "afcecaf688cab2af25a9abd3b3f4d7185676e0f046b8d8222ee364e71171cbad",
+          "size": 175312843,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.30.0/UniForge-win-x64-package.zip",
+            "sha256": "0db2afcb0f995a463d685769ee53a0e3aa80d15e944682edbd88c8ba3bacd634",
+            "size": 220016029
+          }
+        }
+      }
+    },
     {
       "version": "0.29.0",
       "date": "2026-12-04",
