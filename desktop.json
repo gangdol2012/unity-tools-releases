@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.28.1",
+  "latest": "0.29.0",
   "versions": [
+    {
+      "version": "0.29.0",
+      "date": "2026-12-04",
+      "notes": "New: Voice and Video, two tools in the sidebar that need no Unity project (and that Agent can use). Voice speaks anything with ElevenLabs, OpenRouter or Gemini voices: a Speak page that keeps everything you make, scripts with a cast, takes and audio tags played as a whole or performed together as one scene, sound effects, per-voice settings, pronunciations you can hear before saving, the ElevenLabs Voice Library, and exports with a list of the lines for your game. Video makes short clips from a prompt and pictures, with camera, style and mood helpers, Improve, a viewer with frame steps, slow motion and side-by-side compare, and sequences exported as one MP4. Chat, much better: edit any message or ask again and keep every version, branch into a new chat, code in colour with Save, live previews of HTML pages, SVG pictures and diagrams, find in a chat, search that opens at the match, queued messages, quotes, Continue, formatted copy, and Settings › Chat (model, thinking, style, send key, personal preferences). Home gets a \"Create without a project\" row, and there is a Keyboard Shortcuts sheet. Changed: asking again keeps the earlier answer as a version, and a sent message moves to the top while the answer grows below it. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.29.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-mac-arm64.zip",
+          "sha256": "5393dbdef1f0feee4a43cd56d84fb3370fa57b517e3b45e9393cbd2bad68dc30",
+          "size": 188629773,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-mac-x64.zip",
+          "sha256": "841ad791b5227b20e211bc2a4cf949e52b44c57aa4b786c8e89bd23ab73055c7",
+          "size": 189441586,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-win-x64.exe",
+          "sha256": "4f1be31ae7eadc6f8d78cc282db80576cd829acdd0883be1b2f5b21102de4857",
+          "size": 175297271,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.29.0/UniForge-win-x64-package.zip",
+            "sha256": "aafe7954108416e27904e0f4067a00e4bb4a8f318d83e9147b78e9efa79e53be",
+            "size": 219999471
+          }
+        }
+      }
+    },
     {
       "version": "0.28.1",
       "date": "2026-12-04",
