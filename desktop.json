@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.27.0",
+  "latest": "0.28.0",
   "versions": [
+    {
+      "version": "0.28.0",
+      "date": "2026-12-04",
+      "notes": "Chat, outside any project: a new Chat item under Home opens a Claude chat that belongs to no project. Claude answers through the Claude Code installed on this computer, signed in with your own Claude account (your plan, no API key). Pick Opus, Sonnet, Haiku or Fable, attach pictures, PDFs and text files, and find your chats again after a restart; they are kept on this computer. A paired phone can use the same chats with UniForge for Android 0.16.0. Apply in Edit now makes the piece images itself: after preparing, Edit makes every prepared image (up to 10 at a time, through the same image provider and limits), receives each piece as it arrives and assembles, instead of the model passing each image call to a helper agent. Estimated from recorded Applies: about 40% less Codex usage per Apply that makes pieces. Bundled Unity packages are unchanged since 0.27.0.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.28.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-mac-arm64.zip",
+          "sha256": "e7a69ff3b021e347b17312c79ed21f3f529327c1f45e4e6cb244197a4294fd77",
+          "size": 188414235,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-mac-x64.zip",
+          "sha256": "ffdc4c025f8d72a9f1f72b204608d9418b9bf51c18bb842a7771c125d636e7c8",
+          "size": 189226071,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-win-x64.exe",
+          "sha256": "8646a9f497e5dbccc5911058f3f7e4a10ca0a8c21b2c98a178c441a34778ccc2",
+          "size": 175095738,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.28.0/UniForge-win-x64-package.zip",
+            "sha256": "baf1aa283e51d4c7b7fdb8ac90812cc5b6a7be1a74325ef0e60e812e108b0ff2",
+            "size": 219787037
+          }
+        }
+      }
+    },
     {
       "version": "0.27.0",
       "date": "2026-12-02",
