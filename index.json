@@ -80,6 +80,16 @@
       "name": "unity-tools-base",
       "versions": [
         {
+          "version": "0.4.6",
+          "date": "2026-12-04",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.6/unity-tools-base-0.4.6.vsix",
+          "sha256": "e994ed1141e82a9772752e19cba3084d0b8fc6e14ce1d5eb93174da2a8b89e55",
+          "size": 179062,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- **New routes `GET /v1/base/dialog` and `POST /v1/base/dialog/answer`** (`UnityToolsQuestions.cs`, registered before\n  the bridge listens, both off the main thread because an open dialog holds it). `GET` gives `{supported, open,\n  dialog?}`; `dialog` = `id`, `title`, `message`, `buttons` (the ones that answer it), `options` (checkboxes),\n  `openedUtc`, `openSeconds`. `POST {\"id\", \"button\"}` presses that button on the timer's next tick and answers with\n  `state`: `pressed` (plus the dialog open a moment later, if any), `closed`, `changed`, `noButton`, `notPressed` or\n  `unsupported`. A dialog no tick has seen for 1.5 s counts as closed. Each press is logged to the Console and to\n  `answered-questions.jsonl` with `rule: \"agent\"`. UniForge's Agent uses them; nothing calls them in VS Code yet.\n- **The question timer runs in every Unity with a window** (before: only while `UserSettings/UnityToolsQuestions.json`\n  existed). It still presses nothing on its own: only the person's standing answers from that file, or an answer\n  sent to the route.\n- Readers: hidden views are skipped; push buttons are the answers while checkboxes and radio buttons are `options`\n  (macOS: borderless buttons; Windows: button styles); if a dialog has no push button at all, every button counts as\n  before. Windows' keyboard markers are dropped from reported labels (\"예(&Y)\" → \"예(Y)\"; either form is accepted).\n  Windows with a progress indicator are never questions.\n- The standing-answer Console line names \""
+        },
+        {
           "version": "0.4.5",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-base-v0.4.5/unity-tools-base-0.4.5.vsix",
@@ -915,6 +925,18 @@
       "name": "unity-build-tools",
       "versions": [
         {
+          "version": "0.4.0",
+          "date": "2026-12-04",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.4.0/unity-build-tools-0.4.0.vsix",
+          "sha256": "5564dfbca436ba99e4e2d3191fb1a475aff77ca26962f84e851037ae5c6e5359",
+          "size": 293450,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Unity package unchanged (0.3.1). Includes 0.3.2 (never released on its own).\n\n- **The build service gets a build ready for a phone** (`prepareForPhone(buildId)`, `src/build/phoneInstall.js`): the\n  same checks as Show in Finder (it succeeded, its file is still its own), then an .apk as it is, or an App Bundle\n  turned into one universal .apk with Unity's own bundletool and Java (signed with the project's keystore when its\n  passwords are saved, else the computer's Android debug key), kept in the build's record (`phone/`) for one build at a\n  time. Unity Connection Tools 0.9.0 and UniForge hand it to the Android app (`build.output` / `build.read`).\n- **Build view**: in UniForge, Install on Phone sends the build to a connected phone and shows how the install goes;\n  App Bundles get the button too. VS Code keeps the \"Soon\" button (the computer can't reach a phone from there yet);\n  the phone can still install from its own Build tab through Connection Tools 0.9.0."
+        },
+        {
           "version": "0.3.1",
           "date": "2026-11-30",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.3.1/unity-build-tools-0.3.1.vsix",
@@ -964,8 +986,8 @@
         }
       ],
       "displayName": "Unity Build Tools",
-      "description": "Build your Unity game with any build profile, edit profiles, and let Unity's questions answer themselves while it builds. Live progress, size breakdown and build history. Experimental.",
-      "summary": "Experimental: build your game with any build profile, edit profiles, and let Unity's questions answer themselves while it builds.",
+      "description": "Build your Unity game with any build profile, edit profiles, and let Unity's questions answer themselves while it builds. Live progress, size breakdown and build history.",
+      "summary": "Build your game with any build profile, edit profiles, and let Unity's questions answer themselves while it builds.",
       "order": 7,
       "needs": [
         "editor",
@@ -974,7 +996,7 @@
       "worksWith": [
         "gangdol.unity-agent-tools"
       ],
-      "recommended": false
+      "recommended": true
     },
     {
       "id": "gangdol.unity-tools-model",
@@ -1177,5 +1199,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-12-04T13:04:36.442Z"
+  "updatedAt": "2026-12-04T16:16:42.055Z"
 }
