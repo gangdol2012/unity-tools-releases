@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.33.0",
+  "latest": "0.33.1",
   "versions": [
+    {
+      "version": "0.33.1",
+      "date": "2026-12-05",
+      "notes": "Make a Video now says exactly why Kling AI refused a video for money. Kling's API packages pay only for some models: Flagship packages only for Kling 4.0 / 4.0 Flash, V3 Only packages only for Kling 3.0, and Avatar (what Make a Video uses) needs an Advanced or General video package. Credits and plans on the Kling website never work in the API. When Kling refuses, UniForge reads the account's packages right away (a free call) and the failed video names the package and the reason, with a See Packages button. The Kling key's Test now shows the units left for Avatar, or which packages can't pay for it. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.33.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-mac-arm64.zip",
+          "sha256": "bbcba3ef297ff84496d660aaf3bd6ac1080aacd7d065903b7fc656ed19cd5b88",
+          "size": 188693667,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-mac-x64.zip",
+          "sha256": "1c084c51c5e4ea7acd42d39f8bc8e4dafcbf9067d72e69f84c24b06537a95635",
+          "size": 189505503,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-win-x64.exe",
+          "sha256": "ee5a1e3d8d4a6122e84246f7842fd688126f1e267260b8b33c0b0b05b226f317",
+          "size": 175356496,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.1/UniForge-win-x64-package.zip",
+            "sha256": "9fd8cfaa55588e48e1deb107281ac0ba8a8b1aaeca69c3adba7f65497948859d",
+            "size": 220062877
+          }
+        }
+      }
+    },
     {
       "version": "0.33.0",
       "date": "2026-12-05",
