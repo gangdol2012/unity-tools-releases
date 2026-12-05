@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.35.0",
+  "latest": "0.36.0",
   "versions": [
+    {
+      "version": "0.36.0",
+      "date": "2026-12-05",
+      "notes": "Agent can now do what you do in Voice and Video: act a script out as one scene, search ElevenLabs' Voice Library and add voices, change a voice's settings (or give some takes their own settings while the voice keeps its own; Voice marks those takes \"Own settings\"), read and edit scripts (speakers, lines, order, pronunciations), make new takes and pick, clean up or delete them, stop a video being made, Sync Again a Kling 4.0 video that came back not lip-synced, and list Kling's voices with samples. What Voice and Video make now reaches Agent as files it can use anywhere: every take, scene, sound effect, voice-design candidate and voice sample, and finished videos also with their sound as a WAV of its own beside the frame sheet. Designing a voice gives Agent every candidate to choose from. A Kling key alone now gives Agent Make a Video and the video tools to follow it. Deleting a video take also deletes the files made from it. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.36.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-mac-arm64.zip",
+          "sha256": "3aef60a5db7157d30224825c402fedc7cf1b8339f15d1167926e8e0af891a607",
+          "size": 188719461,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-mac-x64.zip",
+          "sha256": "539ab86bd1472c4d2433ffbb0af9e031aa5b900b289a99a1c739ca2b1fd41e64",
+          "size": 189531286,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-win-x64.exe",
+          "sha256": "f2c6da3b4f7bfc3ad370a77d15c855d985dfdd39588950fd837b9806c056b659",
+          "size": 175380538,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.36.0/UniForge-win-x64-package.zip",
+            "sha256": "ea210d1837a5d4bd363814417118ee5d2de2131cc16aea23a2e83230f5ed6890",
+            "size": 220088669
+          }
+        }
+      }
+    },
     {
       "version": "0.35.0",
       "date": "2026-12-05",
