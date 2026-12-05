@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.30.0",
+  "latest": "0.31.0",
   "versions": [
+    {
+      "version": "0.31.0",
+      "date": "2026-12-05",
+      "notes": "Voice and Video, rebuilt. Video now opens on one box: describe the video (or drop a picture to bring it to life), press Generate, and everything you make appears below, newest first. No shots to create or name first; the words and pictures stay for the next try. Settings are one pill, with recommended models first, what each is good at and its price a second. Failures say what went wrong in plain words with the one thing to do, like Add Credits. New Starred page; start a new video from any frame. Speak has a voice list with samples of every voice in your accounts, voice settings right beside it, and recordings with full-width waveforms you can click. Sound Effects, scripts and My voices got the same look. Fixed: a picture without words was refused by OpenRouter, and Make a Video couldn't send its recording (OpenRouter takes sound only by web link; it now goes through a temporary filebin.net link that's deleted as soon as the video is done). Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.31.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-mac-arm64.zip",
+          "sha256": "a391a3bce14b2726aba90fb9d565eeeb1173c88cdba210a89487cbdacdec17af",
+          "size": 188681478,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-mac-x64.zip",
+          "sha256": "f69b2420e170992a9745f1df761e12752d37ddbb6ba3b1dca317479b9d6afc26",
+          "size": 189493318,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-win-x64.exe",
+          "sha256": "48cfbb899230dddcf852ee911f8707c0922e21689096450307914e0fa4d2abd3",
+          "size": 175344751,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.0/UniForge-win-x64-package.zip",
+            "sha256": "b4d26b06b279824b20aa2e55252288c03064a46e64d0f7ba1771939dbc1bf7dd",
+            "size": 220050714
+          }
+        }
+      }
+    },
     {
       "version": "0.30.0",
       "date": "2026-12-04",
