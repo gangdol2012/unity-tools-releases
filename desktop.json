@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.32.0",
+  "latest": "0.33.0",
   "versions": [
+    {
+      "version": "0.33.0",
+      "date": "2026-12-05",
+      "notes": "Make a Video now goes straight to Kling AI, with no service in between: your picture and recording go to Kling inside one request. Kling Avatar Pro (1080p, about $0.11 a second) is the default; Standard (720p) costs about half. Add a Kling AI key in Make a Video or Settings › Voice & Video. Kling's API is prepaid: buy a video resource package in Kling's developer console (its units expire; failed videos cost nothing); the key's Test shows the units left. Kling's own errors, such as no units left, are shown in plain words. fal.ai is no longer used; videos made before stay, and Make Again on them uses Kling. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.33.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-mac-arm64.zip",
+          "sha256": "dcd7cf3f5aa2523a7e4fc110c5def36b9f14b38435f307acc177b92a479d9efa",
+          "size": 188689982,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-mac-x64.zip",
+          "sha256": "2e4740b331c9315f76151e168b1f3aa4f8877d1d4662c1af1ee628a96f31e765",
+          "size": 189501777,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-win-x64.exe",
+          "sha256": "04f8e134ffad09e791abd4fc0e8db9c614d51b85c9e622289aff483f13175474",
+          "size": 175353057,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.33.0/UniForge-win-x64-package.zip",
+            "sha256": "8eedaccb7d8f0dc2d51bbf983bdfa7b161aa835c5748aa0fa9288a346cea0004",
+            "size": 220059189
+          }
+        }
+      }
+    },
     {
       "version": "0.32.0",
       "date": "2026-12-05",
