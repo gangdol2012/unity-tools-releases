@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.36.0",
+  "latest": "0.37.0",
   "versions": [
+    {
+      "version": "0.37.0",
+      "date": "2026-12-05",
+      "notes": "Make a Video adds Kling 4.0 Omni Reference and Kling 4.0 Flash Omni Reference: your own recording, paid from a Flagship package. UniForge makes a video of the picture held still with your recording as its sound and gives it to Kling 4.0 as a reference video; Kling makes the person speak it, keeping your recording as the video's sound and leading the lips with it. Recordings of 3–30 s (Flash 3–20 s); about 0.8 Kling units a second with Flash at 720p. Kling takes videos only by a link, so the reference video goes to filebin.net under a random address and is deleted as soon as the video ends; Make a Video says so beside Make Video. Agent can use these models too. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.37.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-mac-arm64.zip",
+          "sha256": "c6d428689e7843cc7b5794b784d33a5628a1e9ee51653ad1c27efabcc9c3d2bc",
+          "size": 188724670,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-mac-x64.zip",
+          "sha256": "d848089bdf9dda362355fdb34c5153e5b289ca8cfb27f60d15a4d2840d635700",
+          "size": 189536488,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-win-x64.exe",
+          "sha256": "1dbc310590042b707bd5a167bbf2d81791124ab26e0a9b40f210f9d065d8d23b",
+          "size": 175385224,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.0/UniForge-win-x64-package.zip",
+            "sha256": "d2c366c9b83cc95bd04437eb46acd683a6eb6ed98894a97d90f643cf5b22d8ef",
+            "size": 220093802
+          }
+        }
+      }
+    },
     {
       "version": "0.36.0",
       "date": "2026-12-05",
