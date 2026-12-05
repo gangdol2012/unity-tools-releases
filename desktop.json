@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.31.0",
+  "latest": "0.31.1",
   "versions": [
+    {
+      "version": "0.31.1",
+      "date": "2026-12-05",
+      "notes": "Fixed: talking videos refused with \"Insufficient credits\" while the account had plenty. OpenRouter holds an estimated cost against your balance and your key's own spending limit before a video starts, and for talking-avatar models that hold can be far more than the price. UniForge now says which limit stopped the video (the key's own limit, money still held for videos in progress, or a hold larger than your balance), shows your key's remaining limit and balance, and offers one click to make the same video with a cheaper model such as Avatar 6 Turbo.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.31.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-mac-arm64.zip",
+          "sha256": "b2d5f55a5d94bffbd4cf0a91cc86d0b7ef8e4db3960a8674f9935003fa177061",
+          "size": 188684322,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-mac-x64.zip",
+          "sha256": "e279415a0e269f03580704043d0af19cdcb97a43ab16678d5634d436da8c5096",
+          "size": 189496134,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-win-x64.exe",
+          "sha256": "1312433c0be3282754de8221c4f14994b906492981f4e928bed451c609c68d28",
+          "size": 175347585,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.31.1/UniForge-win-x64-package.zip",
+            "sha256": "526441ba613d3a3696fffaa809244fa7b7556ad8568a03544eead6509c687915",
+            "size": 220053508
+          }
+        }
+      }
+    },
     {
       "version": "0.31.0",
       "date": "2026-12-05",
