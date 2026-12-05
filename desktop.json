@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.34.0",
+  "latest": "0.35.0",
   "versions": [
+    {
+      "version": "0.35.0",
+      "date": "2026-12-05",
+      "notes": "Make a Video adds Kling 4.0 + Lip-Sync and Kling 4.0 Flash + Lip-Sync: your own recording on a Kling 4.0 video. Kling 4.0 makes the video from the picture (saying the recording's words when they're known), then Kling's Lip-Sync redraws the mouth to your recording, and only your recording is heard. All on Kling's own API, nothing uploaded elsewhere; recordings of 3–30 s (Flash 3–20 s). Lip-Sync is paid from an Advanced or General Kling package (not Flagship): when yours can't pay for it, Make a Video says so before anything is spent. If Lip-Sync doesn't happen, the Kling 4.0 video is kept with a note saying why, and Sync Again syncs it later paying only Lip-Sync. Videos carry on across a restart without being made or synced twice. Agent can use these models too. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.35.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-mac-arm64.zip",
+          "sha256": "75be20409d9ac0198c2fa4d2a54e888b2650ce72c7ddc22c3badc3f84e610bbd",
+          "size": 188708939,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-mac-x64.zip",
+          "sha256": "727f64471e051e83439e84ec680f49a9b44d9b939bc2ad640b8adf3812c49285",
+          "size": 189520758,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-win-x64.exe",
+          "sha256": "1ed37a664b19a25cdacfed07182a2574201ef1bdf40bc10774f62d1c5a361a1f",
+          "size": 175371155,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.35.0/UniForge-win-x64-package.zip",
+            "sha256": "3e8c3f01ba62c28075b4b7f0bb471e1d20fb31075b715727d26d0c71849f249e",
+            "size": 220078173
+          }
+        }
+      }
+    },
     {
       "version": "0.34.0",
       "date": "2026-12-05",
