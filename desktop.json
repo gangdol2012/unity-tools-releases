@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.37.1",
+  "latest": "0.38.0",
   "versions": [
+    {
+      "version": "0.38.0",
+      "date": "2026-12-05",
+      "notes": "Voiser joins Voice as a second voice service, and ElevenLabs Professional Voice Cloning arrives. Add a Voiser key in Settings › Voice & Video to find Voiser's voices (free samples, language and gender filters), speak with them in Speak, scripts and Agent, and tune each one: speed, pitch, stability and the voice's emotions. Takes show the Voiser credits they used. Voiser speaks 12 languages, not Korean. Clone a voice now has three ways: ElevenLabs Instant (as before), ElevenLabs Professional (long recordings, pick the speaker when others talk, the owner reads verification lines, then a few hours of training, followed in My voices), and Voiser (the owner reads Voiser's consent sentence). Both spoken checks can be recorded right in UniForge. Also includes the Kling 4.0 Omni Reference fix from 0.37.2 (the still video goes as the video to edit, Kling makes the sound while hearing your recording). Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.38.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-mac-arm64.zip",
+          "sha256": "c05143814727d8baa4fea7603b2848163aec8d5ea170b6f7616c9aad6f1d7f76",
+          "size": 188752040,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-mac-x64.zip",
+          "sha256": "1dab9f7f8f8d307a709099c2ec4bbea7d73b5b0931a13dd91f66bc1b2da78508",
+          "size": 189563892,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-win-x64.exe",
+          "sha256": "f73541b75efda6759adf84222a9ee3ac3f3963abcbf57bceb81eddaaa08f356f",
+          "size": 175410430,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.0/UniForge-win-x64-package.zip",
+            "sha256": "2bfeebfbeb7ef107c097a1a404a461f92e0176ec1cabba99ab54303e17977e25",
+            "size": 220120981
+          }
+        }
+      }
+    },
     {
       "version": "0.37.1",
       "date": "2026-12-05",
