@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.37.0",
+  "latest": "0.37.1",
   "versions": [
+    {
+      "version": "0.37.1",
+      "date": "2026-12-05",
+      "notes": "Fixes \"Video format is invalid\" with Kling 4.0 Omni Reference in Make a Video. filebin.net gives the file itself only to curl and wget; other clients, Kling's servers among them, got a one-time warning web page instead of the reference video. UniForge now gives Kling the file's own address on filebin's storage (valid for 15 minutes; Kling fetches it within seconds), after checking that it answers with the video. Deleting the bin when the video ends still removes the file. Failed videos can be made again with Try Again. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.37.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-mac-arm64.zip",
+          "sha256": "42b79931df9f1af4d8867bc6c91c6386a1e2f565f4dd0243d6e64236f3a93031",
+          "size": 188725744,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-mac-x64.zip",
+          "sha256": "e71ec73a1b9e82b9b524edf8732ce1f2641f0dfa96603f5ad9c005e369df34da",
+          "size": 189537532,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-win-x64.exe",
+          "sha256": "f77f7769ccf10c18168854128a0d9fbebad901d432fc928374be5fca83b6d299",
+          "size": 175386161,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.37.1/UniForge-win-x64-package.zip",
+            "sha256": "9838be1a740631b8a8882fc40a02b2701841506a3e3c55fcac00174a15e762a6",
+            "size": 220094848
+          }
+        }
+      }
+    },
     {
       "version": "0.37.0",
       "date": "2026-12-05",
