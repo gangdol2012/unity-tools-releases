@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.38.1",
+  "latest": "0.38.2",
   "versions": [
+    {
+      "version": "0.38.2",
+      "date": "2026-12-06",
+      "notes": "Fixes paired phones losing a Windows computer while UniForge is closed. An update that installs when UniForge quits had to stop the small background helper that lets your phone reach the computer and start UniForge, and nothing started it again until UniForge was opened. Now the update starts the helper again as soon as it is in place. Signing in after an update works again too (Windows and Mac): the helper no longer steps aside for an app version that isn't there. On Windows the internet tunnel no longer opens a console window. Bundled Unity packages unchanged. Installed copies get this with the 0.38.2 update itself, so that one update still leaves the phone without the computer until UniForge is opened once.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.38.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-mac-arm64.zip",
+          "sha256": "a2410b40c7030871d88bf722570770c4adbf6009681eb50032ea81d932663ef2",
+          "size": 188754609,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-mac-x64.zip",
+          "sha256": "d532b2cd1b82bce4d9569ac40b3aedca70d42a63e541ff529ea2abdcdf32a845",
+          "size": 189566441,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-win-x64.exe",
+          "sha256": "1c155507d9e097b61e124da89e3ef5e077bf0d60dd2de2e401975aba9164f0a5",
+          "size": 175413020,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.38.2/UniForge-win-x64-package.zip",
+            "sha256": "1026b44d6522f84ef4e23b9f166cb34df79cc5906d6d3db5b36fbddb0e6d9072",
+            "size": 220123533
+          }
+        }
+      }
+    },
     {
       "version": "0.38.1",
       "date": "2026-12-06",
