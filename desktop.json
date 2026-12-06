@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.40.1",
+  "latest": "0.40.2",
   "versions": [
+    {
+      "version": "0.40.2",
+      "date": "2026-12-06",
+      "notes": "Omni Reference sends your prompt as written. Kling 4.0 Omni Reference in Voice › Make a Video now sends Kling what Kling's own app sends: your prompt exactly as you wrote it, instead of UniForge's English \"Edit … keep everything else\" prompt, which made Kling keep the still picture still (closed mouth). Left empty, a built-in prompt modeled on a working Kling-site prompt is used. The prompt box for Omni Reference is larger and keeps line breaks (up to 4,000 characters). The video's length is the recording's rounded down, as Kling's app does, and the price follows Kling's rule for that. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.40.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-mac-arm64.zip",
+          "sha256": "a9e64f6d38301c2403abeca9b82047106a166afdd9ddc44d91eb135de914d6ad",
+          "size": 189111396,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-mac-x64.zip",
+          "sha256": "3cd19ce05a8b3a6eb15dccb67a44ea264c6c8af12f441e5b7412ec1ddcc9b861",
+          "size": 189923237,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-win-x64.exe",
+          "sha256": "af6d31a69337262ac41dca1bc62756480cb51266b17048fbf75ca879c3693177",
+          "size": 175710151,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.2/UniForge-win-x64-package.zip",
+            "sha256": "e03aa614bb0082095c805e158703e7c8c6c3d629d96102da7598228dd4871b02",
+            "size": 220465322
+          }
+        }
+      }
+    },
     {
       "version": "0.40.1",
       "date": "2026-12-06",
