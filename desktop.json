@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.39.1",
+  "latest": "0.40.0",
   "versions": [
+    {
+      "version": "0.40.0",
+      "date": "2026-12-06",
+      "notes": "One look across UniForge. Unity and web projects, Chat, Voice and Video now look and work the same wherever they do the same thing. A Unity project's Agent works like Chat: your chats in a list on the left, the message box right under the greeting, and short ways to start. A web project's Build is laid out like a Unity project's: Website, Android APK and App Bundle in the list, each with its last build. Every page's list, empty screens, message boxes and buttons share one style, and a Unity project's Overview shows its Unity version and what Unity is doing. Fixed: the pointer turning into a grey dot over the phone and tablet Preview (taps and swipes still reach the app as touches, and dragging scrolls like a finger); the text cursor over labels in Agent and Edit; Play's \"Unity is closed\" card being hidden; out-of-line icons on some buttons in Debug and Build. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.40.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-mac-arm64.zip",
+          "sha256": "73877686f2c18217e37a0676dc9ab23d269cc11648b0dfab75ca26046378f8e6",
+          "size": 189109404,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-mac-x64.zip",
+          "sha256": "2138fadddbe28d44284e998a37a00a5436742e4786ce7065e9da03559eb695ae",
+          "size": 189921247,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-win-x64.exe",
+          "sha256": "0f6ca50bf064c404ed0676282bbb40f748643db1a402f10779d26d89a1e0ac03",
+          "size": 175708440,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.0/UniForge-win-x64-package.zip",
+            "sha256": "8e75e6cf9d140db9cae6c4cc5c8ab4004d3821c3c8680512af29be4997dddb2a",
+            "size": 220463366
+          }
+        }
+      }
+    },
     {
       "version": "0.39.1",
       "date": "2026-12-06",
