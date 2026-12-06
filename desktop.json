@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.40.0",
+  "latest": "0.40.1",
   "versions": [
+    {
+      "version": "0.40.1",
+      "date": "2026-12-06",
+      "notes": "Effort levels as Claude has them. Chat and a web project's Agent now offer Claude's own effort levels, Low, Medium, High, Extra high and Max, instead of Quick, Standard and Deep, with High by default; the chosen level shows next to the model. Earlier choices carry over: Quick becomes Low, Standard High and Deep Max. A Unity project's Agent names its levels the same way (Extra high rather than xhigh). Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.40.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-mac-arm64.zip",
+          "sha256": "c454cc750a8ba1820f30582a59b4af16e4b43b1fdd62405eab9dc549945903c7",
+          "size": 189109858,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-mac-x64.zip",
+          "sha256": "3072413106a3fed30e554f24c00726fa164ed1e44703df668af222f8648fd389",
+          "size": 189921694,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-win-x64.exe",
+          "sha256": "4b64df09f46c94349557209fee93d9cebb2c33c3126478b6e02dbf56a6f420d8",
+          "size": 175708803,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.40.1/UniForge-win-x64-package.zip",
+            "sha256": "f48fa2ad67fc7a4e39b550cb028c160f84efa074223ac766e02e22e193b7efaf",
+            "size": 220463790
+          }
+        }
+      }
+    },
     {
       "version": "0.40.0",
       "date": "2026-12-06",
