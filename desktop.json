@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.39.0",
+  "latest": "0.39.1",
   "versions": [
+    {
+      "version": "0.39.1",
+      "date": "2026-12-06",
+      "notes": "Voice and Video work from your phone. With UniForge on Android (0.17.0 or newer) paired to this computer, you can speak lines, make sound effects and talking videos, pick and hear your voices, and make videos from words and pictures right on the phone, using this computer's keys. Everything is made and kept on this computer; the phone plays, shares or saves it, and tells you when a video is ready. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.39.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-mac-arm64.zip",
+          "sha256": "6522443592d75ab9dfcbc15d157020a280b8b494837903e458d98f2868d3afe2",
+          "size": 189102908,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-mac-x64.zip",
+          "sha256": "cfc47bba8ad2775af05454b9371790459643d3f4601de22184895596cb8d38d5",
+          "size": 189914754,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-win-x64.exe",
+          "sha256": "dfa766ef9e5f54863fcf6c04de061e4884e73e837a9765d0a29d22f3900172bd",
+          "size": 175702198,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.1/UniForge-win-x64-package.zip",
+            "sha256": "8d9639e2d170d572d3cd3626d5edff201fba7234c8946f34702588326abec989",
+            "size": 220456863
+          }
+        }
+      }
+    },
     {
       "version": "0.39.0",
       "date": "2026-12-06",
