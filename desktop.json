@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.38.2",
+  "latest": "0.39.0",
   "versions": [
+    {
+      "version": "0.39.0",
+      "date": "2026-12-06",
+      "notes": "Web apps and PWAs join Unity games. New Project now asks what you're making: a Unity game, or a web app / PWA started from one of eleven architectures (React + TypeScript by default; Vue, Svelte, Preact, Solid, Lit, Vanilla, Next.js, Astro, Plain HTML and more), installable as an app out of the box. Existing web folders can be added too. Each web project says who it is for (phones and computers, phones, or computers), and Agent designs for that unless you ask otherwise. Preview runs the project's own development server on this computer and shows it right in UniForge, no build needed: phone, tablet, laptop, phone and laptop side by side, or full; it behaves like an installed app, and Open as App gives it a window of its own. Agent is your own Claude Code working in the project's folder, exactly as in a terminal, plus tools to look at the Preview; choose Full access, Edits only, Ask first or Plan. Build makes files ready to upload to any web host (with a zip, and a way to try them first) and Android apps: APK or App Bundle for Google Play, signed with an upload key UniForge makes and keeps for you (or your own), and installs an APK on a USB phone or emulator. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.39.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-mac-arm64.zip",
+          "sha256": "ca1a94d4c34df8d615902a475b59cebf434d7e8e58c3860d55ed5c1915a20712",
+          "size": 189097700,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-mac-x64.zip",
+          "sha256": "adc4926838a8d63740ba5d0f3527b6cb27761d9a6c59d7c946dc76af169bb85b",
+          "size": 189909532,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-win-x64.exe",
+          "sha256": "453b1accf81293a82f034d8366ec7ca188ceebf5bc54d8d49947b9adb3fca58e",
+          "size": 175697332,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.39.0/UniForge-win-x64-package.zip",
+            "sha256": "8a15ac046c431e0dfb869e02058b4b599d296942a2a651c7b53c4ef744ecc642",
+            "size": 220451759
+          }
+        }
+      }
+    },
     {
       "version": "0.38.2",
       "date": "2026-12-06",
