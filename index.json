@@ -868,6 +868,16 @@
       "name": "unity-connection-tools",
       "versions": [
         {
+          "version": "0.10.1",
+          "date": "2026-12-07",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.10.1/unity-connection-tools-0.10.1.vsix",
+          "sha256": "87861f79db652f89e2022ad9772de2adb62a004676f49011a5d8a6b52f00b8fe",
+          "size": 193974,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- **No console window for the internet tunnel on Windows.** cloudflared (a console program) now starts with\n  `windowsHide` (src/phone/tunnel.js). Started from a process without a console, Windows opened a window for it, and\n  closing that window stopped phone access from other networks until the tunnel restarted. Same change in UniForge."
+        },
+        {
           "version": "0.10.0",
           "date": "2026-12-02",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.10.0/unity-connection-tools-0.10.0.vsix",
@@ -1222,5 +1232,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-12-04T16:18:44.610Z"
+  "updatedAt": "2026-12-07T11:43:54.440Z"
 }
