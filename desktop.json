@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.41.1",
+  "latest": "0.41.2",
   "versions": [
+    {
+      "version": "0.41.2",
+      "date": "2026-12-08",
+      "notes": "Clone Strength for professional voice clones. A professional clone speaking with Eleven v4 (a model it's trained on) now has ElevenLabs' Clone Strength in its voice settings, on Speak and in My voices: lower sounds smoother and more flexible, higher stays closer to the training recordings (ElevenLabs suggests 0%, and about 50% for a distinctive accent or delivery). It's sent with every v4 line and with scenes performed together, and never to voices or models ElevenLabs doesn't apply it to; an instant clone's settings say Likeness does that job for it. A professional clone's model choices now list only the models ElevenLabs trained it on (Eleven v4 Turbo joins the models), with a shortcut to Eleven v4. Agent can set it too. UniForge for Android 0.21.0 has the same. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.41.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-mac-arm64.zip",
+          "sha256": "90c978cb029066e44ffd1dc40c1f76d19bb0dfb8a387e8dc49f2d045774f7089",
+          "size": 189138845,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-mac-x64.zip",
+          "sha256": "104ebe91ceafaf4c3254460e54404c4c2d6cbf7cfc91eb41acd769e92b0902e8",
+          "size": 189950662,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-win-x64.exe",
+          "sha256": "5ab466aeafb795de9a9f2eca04351444aa3c37c154a8e9d81a95a1993dc3c49e",
+          "size": 175736056,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.2/UniForge-win-x64-package.zip",
+            "sha256": "06efd5da2cafa3673933fb6091b394b02c600d2aefc79ad35d62d9b1ebbd84bf",
+            "size": 220492690
+          }
+        }
+      }
+    },
     {
       "version": "0.41.1",
       "date": "2026-12-08",
