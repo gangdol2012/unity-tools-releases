@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.41.2",
+  "latest": "0.42.0",
   "versions": [
+    {
+      "version": "0.42.0",
+      "date": "2026-12-08",
+      "notes": "Build settings from the phone. With UniForge for Android 0.22.0, the phone's Build tab does everything the Build tab here does: a profile's scenes, platform settings, debugging and packaging, and scripting defines; New Profile, Make Active, Duplicate, Rename and Move to Trash; Build and Run, Clean Build and Build To…; the Build menu's options (build numbers, fitting images, after a build); Automatic Answers with your saved answers and Reset to Defaults; and where a profile builds, a folder on this computer chosen in the phone's Files. Android keystore passwords can be typed on the phone when a signed build needs them: they travel only inside the phone's end-to-end encrypted connection, sign that build, and stay in this computer's Keychain (credential store on Windows) only if you tick Remember. Forget Saved Passwords works from the phone too. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.42.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-mac-arm64.zip",
+          "sha256": "966ccfcc4cfadc3b7394ea8c1550c028c909b142367aa8dcf672596c427fec5b",
+          "size": 189141695,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-mac-x64.zip",
+          "sha256": "3c65db716e79633d64bc7e60a9c2095dbfba57c53b1ce64f86896741a18c9cfb",
+          "size": 189953528,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-win-x64.exe",
+          "sha256": "b724440e89a2d2dc1b5c9ec10a51c5bf2438d649e1ef340ca8d7a5534733adf6",
+          "size": 175738727,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.42.0/UniForge-win-x64-package.zip",
+            "sha256": "734cf08a69d905c31fadb5777db4be6e367f24531a5c9da2d17fd8b768a443ae",
+            "size": 220495516
+          }
+        }
+      }
+    },
     {
       "version": "0.41.2",
       "date": "2026-12-08",
