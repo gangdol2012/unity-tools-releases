@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.42.0",
+  "latest": "0.44.0",
   "versions": [
+    {
+      "version": "0.44.0",
+      "date": "2026-12-08",
+      "notes": "One Chat, and Publish to Google Play. Every chat (Chat, a web project's Agent, and a Unity project's Agent on Codex or on Claude) now works the same way, here and on the phone with UniForge for Android 0.24.0. Return steers a running answer at its next step; the Send menu (⌥ Return) waits for the answer to finish; ⌘⇧ Return stops it and sends at once; waiting messages show above the box with Send Now, Edit and Remove. Edit any message or Ask again, with earlier answers kept as versions (‹ 1 / 2 ›), and Branch a new chat from any answer, in Unity chats too (editing a Unity chat's last message can also undo the file changes its answer made). Subagents show as cards with their status and report; background commands keep running after Stop and are listed in one running chip. Unity chats keep everything Agent's panel had: Unity tools, captures, file changes with Review and Undo, model sets, permissions, approvals, plans and Your Unity Rules. New Publish tab in Unity and web projects: sends Android App Bundles to Google Play through Google's own Play Developer API with your developer account's service account key, with tracks, staged rollouts and the store listing, from the window, the phone or Agent.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.44.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-mac-arm64.zip",
+          "sha256": "5b104585988dd8ea1346e0b5c31d2f703f22dc7bf2e1a04ccb3ca188586877d7",
+          "size": 189228064,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-mac-x64.zip",
+          "sha256": "79978800d8196822e68ee89c65f9d23ce04447a80de4c66673fe988b78d14d76",
+          "size": 190039884,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-win-x64.exe",
+          "sha256": "2627e26ae71543e9d704996b26d3367c345d1a9dd69efcaf347c0fbec0b199d1",
+          "size": 175819666,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.44.0/UniForge-win-x64-package.zip",
+            "sha256": "2381881a6bb81df192be729803733ff063ed4a6ec445b25e13e09a91a5c261be",
+            "size": 220581617
+          }
+        }
+      }
+    },
     {
       "version": "0.42.0",
       "date": "2026-12-08",
