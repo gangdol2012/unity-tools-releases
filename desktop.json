@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.41.0",
+  "latest": "0.41.1",
   "versions": [
+    {
+      "version": "0.41.1",
+      "date": "2026-12-08",
+      "notes": "Professional voice cloning verifies again. Since 0.38 the voice owner's reading of ElevenLabs' lines went to an address ElevenLabs doesn't have, so verification always ended in \"ElevenLabs couldn't find what was asked for\"; it now goes to the right one, and a reading ElevenLabs turns down says why and how many tries are left. A voice verified on ElevenLabs' own site now moves on by itself (UniForge asks ElevenLabs while Voice is open, and Check Again asks at once), training starts when it hasn't, and a ready voice speaks with its best trained model (moving up to Eleven v4 when that finishes, unless you chose one). Instant clones lose their \"Needs verification\" mark once ElevenLabs no longer asks. UniForge for Android 0.20.1 does the same on the phone. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.41.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-mac-arm64.zip",
+          "sha256": "6ca82adf6e5a705ce54798390c0e64add340b152b257860aa0085a8610bd9b4a",
+          "size": 189136442,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-mac-x64.zip",
+          "sha256": "af74edb0cd0024c923c1e6ceaf6222c48ba3e33e5c8a4ba69ac43cc6d813df2a",
+          "size": 189948256,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-win-x64.exe",
+          "sha256": "d885755a2db99f8879e715fbcd3fde178bd71820a08f2091a59c395c591e9982",
+          "size": 175734055,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.41.1/UniForge-win-x64-package.zip",
+            "sha256": "40fbf21be190e4f61cc0315228a3dffaa6dff3099270bcf28d46d32661e1be11",
+            "size": 220490297
+          }
+        }
+      }
+    },
     {
       "version": "0.41.0",
       "date": "2026-12-08",
