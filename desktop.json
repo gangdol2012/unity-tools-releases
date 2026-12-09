@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.45.1",
+  "latest": "0.45.2",
   "versions": [
+    {
+      "version": "0.45.2",
+      "date": "2026-12-09",
+      "notes": "Fixes Google Play setup stopping with \"Play Console has more than one developer account here\" even when there's only one. Play Console shows its developer account picker even for a single account; UniForge now opens that account by itself, and when you have several it brings the Play Console window up for you to pick one, once, and remembers it.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.45.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-mac-arm64.zip",
+          "sha256": "31a15c6fc5975922df38ca327551419e0a68a2a9c259f82d3eede4b4f862112b",
+          "size": 189287009,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-mac-x64.zip",
+          "sha256": "fbbc9b5efe128ec8ca92f0ce82ec6763ad4e5d143b7766eeeb4ed60481a72a18",
+          "size": 190098779,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-win-x64.exe",
+          "sha256": "d5d94dc708de49ecad42b0809917af996c289bc612316a89175c675fa8167c61",
+          "size": 175874968,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.2/UniForge-win-x64-package.zip",
+            "sha256": "061040454b0acac73659f976c7eb75b40233f76fa909aada980c31b224b8c144",
+            "size": 220639831
+          }
+        }
+      }
+    },
     {
       "version": "0.45.1",
       "date": "2026-12-09",
