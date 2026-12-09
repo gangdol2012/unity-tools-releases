@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.44.0",
+  "latest": "0.45.0",
   "versions": [
+    {
+      "version": "0.45.0",
+      "date": "2026-12-09",
+      "notes": "Sign in with Google, and your app set up on Google Play for you. Publish now connects with the Google account you use for Play Console: your browser opens, you pick the account, done (no Google Cloud key; key files still work under ⋯). A new app's Publish tab shows what Google Play still needs and one button, Set Up for Me: Agent creates the app in Play Console, uploads the first release, fills the store listing, the App content declarations, Data safety and sign-in details for Google's reviewers (saved in this computer's keychain), using Google's API where it can and Play Console's own pages in a window of their own for the rest; you only sign in there once, and it declares only what your project shows. Release builds publish themselves to internal testing, Android version codes always start above what Google Play has (Unity Build package 0.3.2), and one line of What's new is translated into your store languages. On the phone with UniForge for Android 0.25.0.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.45.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-mac-arm64.zip",
+          "sha256": "1625dc05cb62d58411f70c6513636e9bfa0008040bacd8f0367c6e1ffc1b9744",
+          "size": 189285390,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-mac-x64.zip",
+          "sha256": "3e54b36081b705f34525c1271e46c73c33fa9861126c9d81574f1bdbbfca61e0",
+          "size": 190097192,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-win-x64.exe",
+          "sha256": "9072bd31ceef152cbe170a722b555476430ecdc4a30dc9d163025111c2353dc4",
+          "size": 175873250,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.0/UniForge-win-x64-package.zip",
+            "sha256": "c9a228bc0651d078e1e1935d8cd3ac15a86bb84e2b3fbb11e6f4ee726aac2324",
+            "size": 220638094
+          }
+        }
+      }
+    },
     {
       "version": "0.44.0",
       "date": "2026-12-08",
