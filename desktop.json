@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.45.0",
+  "latest": "0.45.1",
   "versions": [
+    {
+      "version": "0.45.1",
+      "date": "2026-12-09",
+      "notes": "One sign-in for Google Play and Play Console. Sign in with Google now opens in UniForge's own Play Console window (Chrome, Edge or Brave with a profile of its own), so the same sign-in also lets UniForge work in Play Console pages for you: Set Up for Me and Check Play Console no longer ask you to sign in a second time, and the window closes by itself once you're signed in. If Google won't sign in there, the sign-in moves to your usual browser on its own; closing the sign-in window cancels it.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.45.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-mac-arm64.zip",
+          "sha256": "4ef40d5ec420292154701bb049ce039bfd9e152703e993c3a8a3f9e52199dbd4",
+          "size": 189286558,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-mac-x64.zip",
+          "sha256": "c0446abb6019ed2887301da81fc5fd2a58df43d45e14b8825d52e91d23b6528b",
+          "size": 190098372,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-win-x64.exe",
+          "sha256": "33c4cae7d14541ad540cb51fc17ffd3505e158ad835fb68f8b9a1e30dc3abd49",
+          "size": 175874490,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.45.1/UniForge-win-x64-package.zip",
+            "sha256": "061572ae1f699d596253d9f44310f4cc27730fa612c5336325dde549bf8d916a",
+            "size": 220639390
+          }
+        }
+      }
+    },
     {
       "version": "0.45.0",
       "date": "2026-12-09",
