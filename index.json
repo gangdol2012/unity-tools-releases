@@ -958,6 +958,18 @@
       "name": "unity-build-tools",
       "versions": [
         {
+          "version": "0.4.2",
+          "date": "2026-12-09",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.4.2/unity-build-tools-0.4.2.vsix",
+          "sha256": "338c680bb62f2c9b29482f1afbf5768336c1947dcd80aa93e4899a15683feb24",
+          "size": 296161,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Unity package 0.3.2. Includes 0.4.1 (never released on its own).\n\n- **A minimum Android version code** (`minimumVersionCode` in a build request; the build service asks\n  `context.versionCodeFloor()` when given one): the version code is raised to at least it, with or without Increase\n  Build Number, and the build log says \"one above the highest version code Google Play has\". UniForge 0.45 gives one\n  above the highest version code Google Play has for the app, so no build is refused as already used; here, without\n  that hook, builds are unchanged."
+        },
+        {
           "version": "0.4.0",
           "date": "2026-12-04",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.4.0/unity-build-tools-0.4.0.vsix",
@@ -1232,5 +1244,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-12-07T11:43:54.440Z"
+  "updatedAt": "2026-12-09T05:46:11.463Z"
 }
