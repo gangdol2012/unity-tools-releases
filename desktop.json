@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.46.1",
+  "latest": "0.47.0",
   "versions": [
+    {
+      "version": "0.47.0",
+      "date": "2026-12-10",
+      "notes": "Publish is reorganised around what you're doing. Overview says where your app is in words and shows the road to Google Play — the stage you're at, its tasks, and one button for the next step — or, once the app is live, only what needs you. What Google is waiting for sits in one calm line above every section (Send for Review, Publish Changes), and a new app starts with its road instead of a locked menu. Each track card has one button for its next step, Apply for production has its own page, and running work is one slim line while finished work is a short message. Buttons read at a glance: one filled button per screen, and Agent is offered only on the task it can do. Every page is calmer to look at: each part is a heading and one box, cards line up, empty tracks say so in place, and Korean sentences take the right particles. The phone app 0.27.0 gets the same Publish. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.47.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-mac-arm64.zip",
+          "sha256": "331e5b85a139308b667f36a20eafd181ed1ec461de980369265ec3714c81653e",
+          "size": 189423749,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-mac-x64.zip",
+          "sha256": "c6e71bc8fe917203102b3080fb1db3e479f8018334ea29273e89f961fb281abb",
+          "size": 190235589,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-win-x64.exe",
+          "sha256": "0f868e513da11d428764a661c28b868b3466b529313e046a743d7765503bbf96",
+          "size": 176002263,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.0/UniForge-win-x64-package.zip",
+            "sha256": "672943c665f49d437656e4b72b894a68dadd257c3fcb698610c121f1a8248ee6",
+            "size": 220775546
+          }
+        }
+      }
+    },
     {
       "version": "0.46.1",
       "date": "2026-12-10",
