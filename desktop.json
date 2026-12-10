@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.46.0",
+  "latest": "0.46.1",
   "versions": [
+    {
+      "version": "0.46.1",
+      "date": "2026-12-10",
+      "notes": "Publish's Play Console work is much faster, and it no longer fails for apps without production access. Pages that took a minute or more now open in about a second: on Play Console, Overview went from 98 seconds to 6 (starting Chrome included) and testers from 64 seconds to about 1. UniForge took Play Console's \"set up your app\" progress bars for a page still loading and waited each time, and it reloaded the whole site for every step; pages now switch inside the Play Console that's already open, the way its own links do. A Production page that says \"You don't have access to production yet\" no longer makes UniForge forget the app, which sent it the long way round and could end in \"Play Console has no app … yet\". The phone and Agent get the same speed-up. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.46.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-mac-arm64.zip",
+          "sha256": "71e2826d8d548f0bf8d9c79ce95ecc262d012bfea27b9d068c0d549ab3eec4d9",
+          "size": 189407010,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-mac-x64.zip",
+          "sha256": "0148cf095b3d3536504be31ca6e44307ce420354b85417b57c6e0c0afd100dbf",
+          "size": 190218846,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-win-x64.exe",
+          "sha256": "9ee3779fe0b75c58998e0d3d4e711eb6f3baea45814c416ac3d894f132322699",
+          "size": 175987213,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.46.1/UniForge-win-x64-package.zip",
+            "sha256": "39d2910d6d54fe2420ca3a836b30c128f404cc3fa51a33fef3b9e6b2f2f3f30f",
+            "size": 220758811
+          }
+        }
+      }
+    },
     {
       "version": "0.46.0",
       "date": "2026-12-09",
