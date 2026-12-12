@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.47.0",
+  "latest": "0.47.1",
   "versions": [
+    {
+      "version": "0.47.1",
+      "date": "2026-12-12",
+      "notes": "Play Console work that keeps its place and doesn't claim what isn't so. While Agent works in Play Console, Publish no longer moves the window off its page between steps (that threw away half-done questionnaires), and a page that's already open isn't loaded again. Save answers Google's \"Your change has been saved — Go to Publishing overview?\" with Not now instead of leaving the page. A ticked box counts only once Play Console shows it ticked (before, it could look ticked while Play Console had it unticked). Publish follows Google's own checklist for the closed test, and a new app Google hasn't reviewed yet can now move a build to Closed testing: UniForge saves it as a draft, gets it ready in Play Console and says \"Ready to send for review\", instead of failing with \"Only releases with status draft may be created on draft app\". Pages are read only once Google has drawn them, so a half-loaded list can't look finished. Bundled Unity packages unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.47.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-mac-arm64.zip",
+          "sha256": "b38f714082d480ea0cb862ec57fdb115ce4099eda83ab7aa5034e015ffac4544",
+          "size": 189435532,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-mac-x64.zip",
+          "sha256": "24417b498d706be19fa517135d968ec5aab39e1b3b8e61d1b3eb56793321adbb",
+          "size": 190247338,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-win-x64.exe",
+          "sha256": "c7509f5fbf84f391d33bc45d074b82de2e0da2bab029c8ec2a9431c1037d9c38",
+          "size": 176012847,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.47.1/UniForge-win-x64-package.zip",
+            "sha256": "652960d6f500a451f3839c21cbfaefca5a1f3ad23e6ffbd881de73cb8c639bff",
+            "size": 220787154
+          }
+        }
+      }
+    },
     {
       "version": "0.47.0",
       "date": "2026-12-10",
