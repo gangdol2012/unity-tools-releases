@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.48.0",
+  "latest": "0.48.1",
   "versions": [
+    {
+      "version": "0.48.1",
+      "date": "2026-12-14",
+      "notes": "iPhone alerts from every computer. With UniForge on iPhone you hear how your work ended even when the phone is asleep: what finished, what failed or what needs your answer. In 0.48.0 that worked only on a computer that held UniForge's own Apple key; now it works on every computer, with nothing to set up. The alert goes through UniForge's relay, which adds the signature Apple wants. It is sealed with a key from your pairing, so neither the relay nor Apple can read it, and the relay keeps nothing. Everything else, Android and the bundled Unity packages are unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.48.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-mac-arm64.zip",
+          "sha256": "9018cff696ef5d80f9d0d9677077bd06482457e2a69eff1c7ebad6b7772bfb14",
+          "size": 189443532,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-mac-x64.zip",
+          "sha256": "6bee6c51003fee4c853a44349685fd850b7a77f8cc7eee47f61d22a5aa1d286b",
+          "size": 190255401,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-win-x64.exe",
+          "sha256": "cced669c7002e54e5a9a25cb4077b8abe65289dad8e55932b4473299be02f9e2",
+          "size": 176020418,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.1/UniForge-win-x64-package.zip",
+            "sha256": "f21d1d0461bf3136c5dc5a01391b68c8497a74344461bdee8ec4dcefb6b8fee6",
+            "size": 220795075
+          }
+        }
+      }
+    },
     {
       "version": "0.48.0",
       "date": "2026-12-14",
