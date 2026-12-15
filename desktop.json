@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.48.1",
+  "latest": "0.48.2",
   "versions": [
+    {
+      "version": "0.48.2",
+      "date": "2026-12-15",
+      "notes": "Setup can be finished. On a Mac, Accessibility could stay \"not turned on\" while UniForge was already on in System Settings: macOS kept a switch made for a differently signed copy of UniForge, which doesn't count. Allow… now clears that entry before macOS asks, so the switch you turn on is the one that counts. On Windows, Phone connections kept saying \"Not asked yet\" after you had answered Windows' question, because UniForge couldn't read the firewall without administrator rights; it now reads it the way Windows allows and judges the network you're on now. If UniForge is allowed only on other kinds of networks, Allow… adds it for this one. Free disk space has an Open Settings button. Android and the bundled Unity packages are unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.48.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-mac-arm64.zip",
+          "sha256": "d2d3b5f11b967aa7b81e1b8188c2653810b80356fbb6eb7c78ad7633792b70d1",
+          "size": 189445085,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-mac-x64.zip",
+          "sha256": "ae762165413f63274d50f438960bb4e4159421dd7ff93ab37a7cdd4de21d1777",
+          "size": 190256876,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-win-x64.exe",
+          "sha256": "62668adbf8ecb94f4007af403064f29979de5fa30e99ef4bbbfe778e721d6f66",
+          "size": 176022050,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.2/UniForge-win-x64-package.zip",
+            "sha256": "1d279cdfb7b84bfff4815041e985ab61eeff23b0e7329a1912b11d1221be352c",
+            "size": 220796603
+          }
+        }
+      }
+    },
     {
       "version": "0.48.1",
       "date": "2026-12-14",
