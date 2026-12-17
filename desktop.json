@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.48.2",
+  "latest": "0.48.3",
   "versions": [
+    {
+      "version": "0.48.3",
+      "date": "2026-12-17",
+      "notes": "Unity Agent chats start on Codex again. Since 0.46.0 no new Unity Agent chat could start on Codex: the description of UniForge's Google Play tools had grown longer than Codex allows, and Codex then refuses the whole chat. It is shorter now, and the tools themselves are unchanged. Chats on Claude were not affected and work as before. Android and the bundled Unity packages are unchanged.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.48.3",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-mac-arm64.zip",
+          "sha256": "1e0bdd89c03d2534a49ac56cf56c271af1e932c1b3eb75390d83b9fbe12764a2",
+          "size": 189445013,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-mac-x64.zip",
+          "sha256": "c6f29e173cf6f91bb66014fb9f5cdfb54df4a26af55c7e7135dd822aba84a2aa",
+          "size": 190256828,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-win-x64.exe",
+          "sha256": "80061a2c5c4829c9f1a3da0828139530f489dc7cb6ce06e33e3ea6ef90f94cf5",
+          "size": 176021925,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.48.3/UniForge-win-x64-package.zip",
+            "sha256": "c868400008cf9f04e9c8548ed583530e94bebae4335ff469bced3564dfea16d7",
+            "size": 220796548
+          }
+        }
+      }
+    },
     {
       "version": "0.48.2",
       "date": "2026-12-15",
