@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.51.1",
+  "latest": "0.52.0",
   "versions": [
+    {
+      "version": "0.52.0",
+      "date": "2026-12-19",
+      "notes": "새 기능: 햇살마당(유니포지로 만드는 사람들의 카페)과 크로스포인트(제주로 떠나는 트래블 아바타 SNS)가 들어왔어요. 맞춤 설정의 아이디어에서 추가하면 사이드바와 휴대폰에서 쓸 수 있고, 글을 쓸 때만 Google이나 Apple로 로그인하면 돼요. 웹 프로젝트도 iPhone 앱(.ipa)으로 만들어 TestFlight로 보낼 수 있어요(Mac에서는 바로, Windows에서는 빌드 서비스가 열리면). App Store Connect 연결은 안내 창이 한 단계씩 누를 곳을 짚어 줘요. / New: Sunny Yard, a café for people who make things with UniForge, and Crosspoint, a social space where your travel avatar sets out for Jeju. Add them from Customize's ideas to use them in the sidebar and on the phone; you sign in with Google or Apple only to write. Web projects can become iPhone apps (.ipa) and go to TestFlight (on a Mac now, on Windows when the build service opens). Connecting to App Store Connect is now a guided tour that points at each button.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.52.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-mac-arm64.zip",
+          "sha256": "827e41d0858eb78cdb46a4d61c83611130ac438b948c1d9ca1197faf6d090205",
+          "size": 193993601,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-mac-x64.zip",
+          "sha256": "dc1543f66dd6d02c9b003d22b4aa9abb17c872ac777520f23a5ab5597a06a190",
+          "size": 194805418,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-win-x64.exe",
+          "sha256": "a0f2b73597190eea7f8693648e8c08b50975b01a8bba570de778debeb873b49b",
+          "size": 180451953,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.0/UniForge-win-x64-package.zip",
+            "sha256": "7a59fe9c39c8da2e84a0897ce9707c0cd130fc816c7213240e2cd70183dbb147",
+            "size": 225307536
+          }
+        }
+      }
+    },
     {
       "version": "0.51.1",
       "date": "2026-12-19",
