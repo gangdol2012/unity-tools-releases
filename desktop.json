@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.51.0",
+  "latest": "0.51.1",
   "versions": [
+    {
+      "version": "0.51.1",
+      "date": "2026-12-19",
+      "notes": "iOS 빌드 수정: 프로젝트가 Android로 설정돼 있어도 먼저 iOS로 바꾼 다음 빌드해서 AdMob, Google 로그인, Apple 로그인 설정이 빠지지 않아요. 새 기능: Mac에서 iOS 빌드를 완성된 iPhone 앱(.ipa)으로 만들고 TestFlight로 보낼 수 있어요. Windows에서는 빌드 서비스가 열리면 쓸 수 있어요. 맞춤 설정의 동의 내용이 바뀌어서 다시 한 번 물어봐요(휴대폰 앱도 0.31.0으로 업데이트해 주세요). / Fixed: iOS builds from a project set to Android now switch to iOS first, so AdMob, Google and Apple sign-in setup is no longer missing. New: on a Mac, an iOS build can become a finished iPhone app (.ipa) and go to TestFlight; on Windows this starts working when the build service opens. Customize's terms changed and it asks you once more (update the phone app to 0.31.0 too).",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.51.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-mac-arm64.zip",
+          "sha256": "aa445830df754e6e4e84e7afbb999e793e991c5dfc42041980d6ad12897d0eff",
+          "size": 189753106,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-mac-x64.zip",
+          "sha256": "b7dc53a395461d2db82a78b51c3b8f6225139292c83ca61f6ad09292379cbd51",
+          "size": 190564933,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-win-x64.exe",
+          "sha256": "6f8055a778805764238758051624c09aa849634087c2fd922a1fb18fe3c37287",
+          "size": 176288921,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.1/UniForge-win-x64-package.zip",
+            "sha256": "697170144e970e7ea772c61ae11e7997df3740f366d47af06d4e342b56f13a2c",
+            "size": 221090959
+          }
+        }
+      }
+    },
     {
       "version": "0.51.0",
       "date": "2026-12-19",
