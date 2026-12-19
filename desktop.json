@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.50.1",
+  "latest": "0.51.0",
   "versions": [
+    {
+      "version": "0.51.0",
+      "date": "2026-12-19",
+      "notes": "새 프로젝트를 만들 때 한 번 결제해요(프로젝트 1개당 ₩50,000). 카드, 카카오페이, 네이버페이 등으로 결제할 수 있고, 만들기에 실패하면 결제는 다음 프로젝트에 쓰여요. 이미 있는 프로젝트를 추가하는 것은 무료예요. / Each new project is now paid for once (₩50,000). If creating it fails, the payment stays for your next one. Adding a project you already have is free.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.51.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-mac-arm64.zip",
+          "sha256": "950e5980096735156e13c25c505afd26e3b123bb67c09b21e069cd131e10aacd",
+          "size": 189666228,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-mac-x64.zip",
+          "sha256": "63e4487a0a084cdfc8325d9682dd7a98397ca24d4d45e2b3a4449a1f7fa2f1b2",
+          "size": 190478085,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-win-x64.exe",
+          "sha256": "e5aa5d21529b1bf5774254503b7c4a24778879ffbc7e286f0580384353dffbd1",
+          "size": 176217370,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.51.0/UniForge-win-x64-package.zip",
+            "sha256": "7c288c445644078d70c8ac36896dd6f83e962ac8895804a78813c380abc3f8c7",
+            "size": 221008982
+          }
+        }
+      }
+    },
     {
       "version": "0.50.1",
       "date": "2026-12-19",
