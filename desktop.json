@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.50.0",
+  "latest": "0.50.1",
   "versions": [
+    {
+      "version": "0.50.1",
+      "date": "2026-12-19",
+      "notes": "In Korean, 채팅 is now AI 채팅 everywhere, the same as in the phone app 0.29.1. The page that asks before you turn Customize on says more plainly what is sent, what isn't, and what happens if you turn it off; what it means hasn't changed.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.50.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-mac-arm64.zip",
+          "sha256": "cf88a5b53307714f18cfab478839a8dc201fe4f4d29caf8462c4e9b08482d3d8",
+          "size": 189654525,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-mac-x64.zip",
+          "sha256": "ed9b115167b9bfe05bf624c95155fc840af1c1ff6451c12b48ce824b17894ed4",
+          "size": 190466391,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-win-x64.exe",
+          "sha256": "c375f2b9c2af9015c9b606c055b79aa82db5e222f5ca073b4c1a59737df92205",
+          "size": 176206942,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.50.1/UniForge-win-x64-package.zip",
+            "sha256": "214df35cc858a9934e2bf8acea60875749f7a10368a7d0fd1e29e1d9fccc3bcb",
+            "size": 220997717
+          }
+        }
+      }
+    },
     {
       "version": "0.50.0",
       "date": "2026-12-18",
