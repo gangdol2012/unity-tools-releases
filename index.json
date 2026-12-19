@@ -676,6 +676,16 @@
       "name": "unity-agent-tools",
       "versions": [
         {
+          "version": "0.4.1",
+          "date": "2026-12-19",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-agent-tools-v0.4.1/unity-agent-tools-0.4.1.vsix",
+          "sha256": "fbc143adbbc45222b07efb1fd177ef0b25b71a4d882c709fdc43762b86e865d1",
+          "size": 18081661,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- **`unity_build.iphone_app`** (UniForge only): makes the finished app (.ipa) of an iOS build, waits for it, says what is missing, and\n  sends it to TestFlight after asking the user. `unity_build.wait` and `report` say how far the app is."
+        },
+        {
           "version": "0.4.0",
           "date": "2026-11-12",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-agent-tools-v0.4.0/unity-agent-tools-0.4.0.vsix",
@@ -868,6 +878,16 @@
       "name": "unity-connection-tools",
       "versions": [
         {
+          "version": "0.11.0",
+          "date": "2026-12-19",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.11.0/unity-connection-tools-0.11.0.vsix",
+          "sha256": "99ac4f21bba9ac56f31d210807c37ac91c48ea2a985505bb0ff83439d526317d",
+          "size": 205110,
+          "engine": "^1.90.0",
+          "dependencies": [],
+          "notes": "- `build.iphone`, `iphoneMake`, `iphoneStop`, `iphoneSend` and `status.phoneIphone` (UniForge only): a phone sees the finished iPhone app of\n  an iOS build, makes it and sends it to TestFlight. Keys are set up at the computer only.\n\nNeeds Unity Build Tools 0.4.1 for where builds go (the rest works with 0.4.0); UniForge for Android 0.22.0 uses it.\nUniForge 0.42.0 carries the same `src/build.js`.\n\n- **`build.start`** takes what the Build view's Build button takes: `runAfterBuild`, `incrementBuildNumber` and\n  `fitImages` (left out: the computer's setting), Android keystore passwords (`keystorePass`, `keyaliasPass` — empty\n  means the keystore's — and `savePasswords` to keep them in the computer's keychain), and `outputFolder` +\n  `outputName` to build somewhere else once (the profile keeps its place). A computer path (`outputPath`) is still\n  refused. Passwords are taken exactly as typed (≤ 1024 characters), never logged and never repeated in an error.\n- **`build.setSettings`** also takes `revealWhenDone`, `incrementBuildNumber`, `fitImages` and `customDialogs`: saved\n  answers changed one at a time (`{ id, enabled?, answer?, remove? }` — on/off, another of their own buttons, or\n  removed). Saved answers it doesn't name stay as the computer has them, and none is made up from a phone.\n- New **`build.setOutput`** (`{ profileId, folder, name? }` or `{ profileId, reset: true }` → `{ path }`),\n  **`build.signing`** (`{ custom, keystore, alias, saved, canSave }`, never a password) an"
+        },
+        {
           "version": "0.10.1",
           "date": "2026-12-07",
           "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-connection-tools-v0.10.1/unity-connection-tools-0.10.1.vsix",
@@ -957,6 +977,18 @@
       "id": "gangdol.unity-build-tools",
       "name": "unity-build-tools",
       "versions": [
+        {
+          "version": "0.4.3",
+          "date": "2026-12-19",
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-build-tools-v0.4.3/unity-build-tools-0.4.3.vsix",
+          "sha256": "6779da4e59d36e910b38a30ca130bd0ca37d1a8b7f9d83d93f375be98033e3e8",
+          "size": 297403,
+          "engine": "^1.90.0",
+          "dependencies": [
+            "gangdol.unity-tools-base"
+          ],
+          "notes": "Unity package 0.3.4 (0.3.3 was never released).\n\n- **A build for another platform switches Unity to it first and waits for the script reload.** Until now the build switched\n  within Unity's own build call, so Editor code still ran as compiled for the old platform: an iOS build from a project set\n  to Android lacked what plug-ins add under `#if UNITY_IOS` (AdMob's app ID, Google sign-in's address, capabilities), and\n  such an app can close at start. A custom build profile that was active is let go first; otherwise Unity goes back to its\n  platform after the reload. That also fixes making a platform active in the Build tab. The Android signing passwords stay\n  in the Editor's memory through the reload."
+        },
         {
           "version": "0.4.2",
           "date": "2026-12-09",
@@ -1244,5 +1276,5 @@
     }
   ],
   "repository": "gangdol2012/unity-tools-releases",
-  "updatedAt": "2026-12-09T05:46:11.463Z"
+  "updatedAt": "2026-12-19T16:35:36.236Z"
 }
