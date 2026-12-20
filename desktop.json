@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.52.0",
+  "latest": "0.52.2",
   "versions": [
+    {
+      "version": "0.52.2",
+      "date": "2026-12-20",
+      "notes": "휴대폰에서도 프로젝트 키(테스터 키, 일회용 키)를 넣고 새 게임이나 웹 앱을 만들 수 있어요(휴대폰 앱 0.33.0 필요). Mac용 UniForge는 이제 업데이트도 Apple의 확인(공증)을 받은 앱이에요. / You can now type a project key (a tester key or a one-time key) on the phone when you make a new game or web app there (needs phone app 0.33.0). On a Mac, updates are now checked by Apple (notarized) too.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.52.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-mac-arm64.zip",
+          "sha256": "cd34e2477273d470402f1c9f9e21492f22bf117073670ea7ff84524dc1efe816",
+          "size": 193998877,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-mac-x64.zip",
+          "sha256": "8d9bd45ee390bd05d4824e26c63c9820ee40929c63b58782bf4d8ed56242e5ec",
+          "size": 194811457,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-win-x64.exe",
+          "sha256": "d7badd0ff0b210df6b91edb708c4a5613e6a5b7f745839b2566f45bba08a1a31",
+          "size": 180452169,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.52.2/UniForge-win-x64-package.zip",
+            "sha256": "f771589eb6df706ecfbd417ab7b4111e05d0e7ad8873434126d09992a8bd77e6",
+            "size": 225307867
+          }
+        }
+      }
+    },
     {
       "version": "0.52.0",
       "date": "2026-12-19",
