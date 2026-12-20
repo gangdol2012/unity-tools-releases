@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.52.2",
+  "latest": "0.53.0",
   "versions": [
+    {
+      "version": "0.53.0",
+      "date": "2026-12-20",
+      "notes": "AI 채팅, 웹 프로젝트의 Agent, 맞춤 설정을 이제 Claude 대신 Codex로도 쓸 수 있어요(내 ChatGPT 요금제). 메시지 창의 모델 메뉴에서 고르면 되고, 대화 중에 바꿔도 하던 이야기가 이어져요. 둘 중 하나만 있어도 돼요. 휴대폰에서도 앱 업데이트 없이 고를 수 있어요. / Chat, a web project's Agent and Customize now also run on Codex instead of Claude, on your ChatGPT plan. Pick it in the message box's model menu; you can change over in the middle of a chat and it goes on. Only one of the two is needed. It's on the phone too, without an app update.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.53.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-mac-arm64.zip",
+          "sha256": "e44d3ff965677eccec5baef105a1b093e184fada291fadfe3db7c39bc09c67da",
+          "size": 195563098,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-mac-x64.zip",
+          "sha256": "5719c255173eb4fd999bfa514659ba04305541dd6aef51ea611bb8b7a1b18665",
+          "size": 196375649,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-win-x64.exe",
+          "sha256": "8461a5b9ca39f72b86d524c72bb56402c4705684cb526f9bf50e1d36ed28a1b5",
+          "size": 181789695,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.0/UniForge-win-x64-package.zip",
+            "sha256": "5ef7573bfe111aa62d0c83a5ac63511ca1923c9b08699439e53ec5909a4034dc",
+            "size": 226852598
+          }
+        }
+      }
+    },
     {
       "version": "0.52.2",
       "date": "2026-12-20",
