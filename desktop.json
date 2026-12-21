@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.53.0",
+  "latest": "0.53.1",
   "versions": [
+    {
+      "version": "0.53.1",
+      "date": "2026-12-21",
+      "notes": "햇살마당과 크로스포인트가 맞춤 설정을 켜지 않아도 모든 컴퓨터의 사이드바에 있어요. 두 곳 모두 만든 분의 새 버전이에요: 햇살마당은 회원만 볼 수 있고 운영자 기능과 활동 점수가 생겼고, 크로스포인트에는 광장의 게임과 AI 여행자가 생겼어요. 맞춤 설정에서는 한 항목에 채팅을 여러 개 둘 수 있어요. / Sunny Yard and Crosspoint are in every computer's sidebar now, without turning Customize on. Both are their makers' newer versions: Sunny Yard is for members, with tools for its keeper and activity points; Crosspoint has games in its squares and travelers run with AI. In Customize, one customization can have several chats.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.53.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-mac-arm64.zip",
+          "sha256": "b9593899c5a4bb16bb44e853480033b24ff800fff7cf6670b8b685b1e143f457",
+          "size": 205537212,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-mac-x64.zip",
+          "sha256": "61305c751aa30ffef76bd4ad4e844177a66ee20fc9b16166967c5dcaed48ee70",
+          "size": 206349766,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-win-x64.exe",
+          "sha256": "b8017c251ce804b5b5dc8bdd398bcaebe10d8ea60542f24fd517432778d5d863",
+          "size": 191401087,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-win-x64-package.zip",
+            "sha256": "1967658dafb3fb31c843a73d5247a7cf0dd4ec5f79823af6b2c1d65f7db9c05a",
+            "size": 236811800
+          }
+        }
+      }
+    },
     {
       "version": "0.53.0",
       "date": "2026-12-20",
