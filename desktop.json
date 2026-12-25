@@ -3,6 +3,25 @@
   "latest": "0.53.1",
   "versions": [
     {
+      "version": "0.53.3",
+      "date": "2026-12-25",
+      "notes": "맞춤 설정에서 만든 것이 파일이 많아도 빠짐없이 전달돼요. 그 밖에는 0.53.2와 같아요. (Windows) / What you make in Customize is sent on complete, however many files it has; until now only the first 600 went. Everything else is as in 0.53.2. (Windows)",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.53.3",
+      "downloads": {
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-win-x64.exe",
+          "sha256": "b8017c251ce804b5b5dc8bdd398bcaebe10d8ea60542f24fd517432778d5d863",
+          "size": 191401087,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.53.3/UniForge-win-x64-package.zip",
+            "sha256": "3407f147e2af4651cf2a644b624162fadb757bc3a2c9b9249df68bd9b36ee150",
+            "size": 236812920
+          }
+        }
+      }
+    },
+    {
       "version": "0.53.2",
       "date": "2026-12-25",
       "notes": "맞춤 설정에서 만든 것이 8MB보다 커도 빠지지 않고 전달돼요. 그 밖에는 0.53.1과 같아요. (Windows) / What you make in Customize is sent on also when it is larger than 8 MB; it used to be left out. Everything else is as in 0.53.1. (Windows)",
