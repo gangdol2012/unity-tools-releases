@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.54.2",
+  "latest": "0.54.3",
   "versions": [
+    {
+      "version": "0.54.3",
+      "date": "2026-12-26",
+      "notes": "크로스포인트: 이름으로 회원을 찾아 홈을 둘러보고 친구를 신청할 수 있어요. 회원이 자리를 비웠을 때도 ‘바로 하기’를 누르면 게임이 그 회원의 캐릭터를 대신 움직여요. 게임에는 저마다 고른 캐릭터로 나와요. / Crosspoint: find members by name, visit their home and ask to be friends. When a member is away, Play Now lets the game play their character, and everybody appears as the character they chose.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.54.3",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-mac-arm64.zip",
+          "sha256": "af6d0d14250696466e6191e6a8fedd02e7a49872c12d91e8da365e7529d19343",
+          "size": 242846334,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-mac-x64.zip",
+          "sha256": "0ad2fcab939e22f277b08221bdea23d9ed0ca9247296278e4c536175a8cef118",
+          "size": 243658961,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-win-x64.exe",
+          "sha256": "caf277fd354b51a0792d8d8da5b1de7b4776b778fb1e64f5d82583759d205287",
+          "size": 227506794,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.54.3/UniForge-win-x64-package.zip",
+            "sha256": "28cc1cd15a20e5c9f295926434004d1456fd92eb028b4f6355f6bc59deaf5308",
+            "size": 273912346
+          }
+        }
+      }
+    },
     {
       "version": "0.54.2",
       "date": "2026-12-26",
