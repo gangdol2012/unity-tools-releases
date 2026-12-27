@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.56.1",
+  "latest": "0.56.2",
   "versions": [
+    {
+      "version": "0.56.2",
+      "date": "2026-12-27",
+      "notes": "뒤끝 로그인이 돼요. 지금까지는 뒤끝의 보안 장치가 UniForge 창을 막아서, 계정이 있어도 없어도 “요청을 처리하지 못했습니다”만 나왔어요. 뒤끝이 새 가입을 받지 않는 시간이라고 UniForge가 미리 짐작해서 말하던 것도 없앴어요. / Signing in to 뒤끝 (BACKND) works now. Its firewall had refused UniForge's window, so people with and without an account only saw “요청을 처리하지 못했습니다”. UniForge also no longer guesses when 뒤끝 takes new accounts.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.56.2",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-mac-arm64.zip",
+          "sha256": "5032be2e76ca7e8b8034a488d879b0c6b893685775dd670ede98addef34c960c",
+          "size": 243036137,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-mac-x64.zip",
+          "sha256": "4d089228f21bc1ccd405b084c56a5bc05c64f9250bbd8b37dc257af1c7e71e97",
+          "size": 243848765,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-win-x64.exe",
+          "sha256": "705982b2cfa0b6ec21c3c8db6f9f73287bf18591b8955be10ac6e6a23b6e988c",
+          "size": 227682575,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.2/UniForge-win-x64-package.zip",
+            "sha256": "81d531dfb9ef92db6577f6e4ea611e64d0f83f95908465e90ee8d92b829b43a1",
+            "size": 274098566
+          }
+        }
+      }
+    },
     {
       "version": "0.56.1",
       "date": "2026-12-27",
