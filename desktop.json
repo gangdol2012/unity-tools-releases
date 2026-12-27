@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.54.3",
+  "latest": "0.55.0",
   "versions": [
+    {
+      "version": "0.55.0",
+      "date": "2026-12-27",
+      "notes": "게임에 광고를 넣는 일이 쉬워졌어요. 서버 › 결제의 ‘광고 보여 주기’에서 준비하기를 누르면 UniForge가 Google AdMob에 게임과 광고 자리를 만들고, 광고 키트와 ID를 게임에 넣어요. 직접 해야 하는 일(로그인, 약관, 받을 사람 정보)은 화면에 표시해 드려요. 내가 만든 사본에는 테스트 광고만 나와요. / Ads in your game, set up for you: press Set Up under Server › Billing › Show ads, and UniForge adds your game and its ad places to Google AdMob and puts the ads kit and the IDs into the game. What only you can do (signing in, the terms, whom to pay) is marked on the page. Your own copies show test ads only.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.55.0",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-mac-arm64.zip",
+          "sha256": "241a63f477a0f9c4439fe169c41ee9c68b3c4aaac9ee58342d7f562e26c68afe",
+          "size": 242898547,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-mac-x64.zip",
+          "sha256": "1e60429717d9865ac3ab5bd88225a9984ab63f9a89950e56b9b82679b59cc03e",
+          "size": 243711108,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-win-x64.exe",
+          "sha256": "2e9607592ad16cb065c623716c435539344b21e9e7ecc0509a5f1c1abbaab4ed",
+          "size": 227555501,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.0/UniForge-win-x64-package.zip",
+            "sha256": "16741232b8e77c6a6d32e76564a1f75b6ffed4c9bd0dd0661b91be5b5a5e6260",
+            "size": 273963576
+          }
+        }
+      }
+    },
     {
       "version": "0.54.3",
       "date": "2026-12-26",
