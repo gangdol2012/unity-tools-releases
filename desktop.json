@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.55.0",
+  "latest": "0.55.1",
   "versions": [
+    {
+      "version": "0.55.1",
+      "date": "2026-12-27",
+      "notes": "Firebase로 사진과 파일을 올릴 수 있게 준비할 때 “The caller does not have permission”이라며 멈추던 문제를 고쳤어요. Google은 결제 카드가 있는 프로젝트에서만 파일 보관을 켜 줘요. 이제 나머지는 끝까지 준비되고, 파일만 카드를 기다린다고 알려 드려요. / Setting up Firebase for pictures and files no longer stops with “The caller does not have permission”. Google only keeps files for projects with a payment card: now everything else gets set up, and UniForge tells you that files wait for the card.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.55.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-mac-arm64.zip",
+          "sha256": "ee2464eaafa586177b28f1c5e629b1b9928b61928cace3b24113e966a6b3e273",
+          "size": 242899054,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-mac-x64.zip",
+          "sha256": "86b4cd4d439cf372fd40e8f9f259e2e7737b5d4f46248478848b1437dbfc5e00",
+          "size": 243711593,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-win-x64.exe",
+          "sha256": "da387ee335883e564a2f89a839edb2df9400f49ad2ab086e58d1f417d01d21eb",
+          "size": 227555907,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.55.1/UniForge-win-x64-package.zip",
+            "sha256": "abcdb550bf1eab02160afb4f673031bd709e8eab7b44d7b152af8240cf4eab01",
+            "size": 273964093
+          }
+        }
+      }
+    },
     {
       "version": "0.55.0",
       "date": "2026-12-27",
