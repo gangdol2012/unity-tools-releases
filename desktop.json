@@ -1,7 +1,38 @@
 {
   "schemaVersion": 1,
-  "latest": "0.56.0",
+  "latest": "0.56.1",
   "versions": [
+    {
+      "version": "0.56.1",
+      "date": "2026-12-27",
+      "notes": "서버 설정이 처음 하는 사람에게도 맞아요. 뒤끝은 로그인과 가입의 단계마다 무엇을 입력할지 알려 주고, 가입을 받지 않는 시간(평일 밤, 주말, 공휴일)이면 미리 말해 주며 Firebase로 바로 바꿀 수 있어요. AdMob 설정이 앱을 추가한 뒤 멈추던 문제, App Store에 상품을 올릴 때 “제대로 응답하지 않아요”가 나오던 문제, 서버의 구매 확인이 “Pagination” 오류로 멈추던 문제, Apple 페이지에서 “UniForge” 복사가 되지 않던 문제를 고쳤어요. / Server set-up now fits newcomers, too. 뒤끝 (BACKND) says what to type at every step of signing in or signing up, tells you beforehand when it takes no new accounts (nights, weekends, holidays), and lets you use Firebase instead. Fixed: AdMob stopped after adding the app; making things to sell at the App Store said it doesn't answer properly; the server's purchase check stopped with “Pagination”; Copy “UniForge” on Apple's page copied nothing.",
+      "page": "https://github.com/gangdol2012/unity-tools-releases/releases/tag/unity-tools-desktop-v0.56.1",
+      "downloads": {
+        "mac-arm64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-mac-arm64.zip",
+          "sha256": "a6689e1297723dba8b9e7c813387ae98aa73476c29e0a7cdea30fc43c799828e",
+          "size": 243035705,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-mac-arm64.dmg"
+        },
+        "mac-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-mac-x64.zip",
+          "sha256": "a0554481ca60ac868ce4e6fab41222dc22a61fa52d61f7369de8660c98b05150",
+          "size": 243848297,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-mac-x64.dmg"
+        },
+        "win-x64": {
+          "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-win-x64.exe",
+          "sha256": "6c8b00fb0f6ba5a28ce698262186b03e4daa5607fae49ca770fc6515291d51ee",
+          "size": 227682499,
+          "installer": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-win-x64.exe",
+          "package": {
+            "url": "https://github.com/gangdol2012/unity-tools-releases/releases/download/unity-tools-desktop-v0.56.1/UniForge-win-x64-package.zip",
+            "sha256": "7ce43c081f08d40923a6e027a094bedd8c4a08bad2d07d9fed61dd8a4c27a4c3",
+            "size": 274098219
+          }
+        }
+      }
+    },
     {
       "version": "0.56.0",
       "date": "2026-12-27",
